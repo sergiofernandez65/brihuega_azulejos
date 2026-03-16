@@ -1,0 +1,1427 @@
+Traductor de Rutas google sheets 
+
+-- Expositor 1B -- 
+
+
+expositor1b-1 = https://docs.google.com/spreadsheets/d/1rqOkPOof19gILAF_WS3SUaHkgEtKYSaTRL2IjpyaNcE/edit?gid=0#gid=0
+
+expositor1b-2 = https://docs.google.com/spreadsheets/d/1qYmry8v8yyVeXIy8YiLCre-EuVCvHhycIMJJzYKQVBI/edit?gid=0#gid=0
+
+expositor1b-3 = https://docs.google.com/spreadsheets/d/1deGnn_Y4LMjRNbCh3BC_dKMsxM088Apnlc2caE6Hic4/edit?gid=0#gid=0
+
+expositor1b-4 = https://docs.google.com/spreadsheets/d/1kIxHLUbCUytM4Ihxq2DwAyCKVyS1HFVMnvsbi7xl658/edit?gid=0#gid=0
+
+expositor1b-5 = https://docs.google.com/spreadsheets/d/1lj8uGE9ZZaEPdpXg84HwadxW11D6jqTxBFnapg5uN7Y/edit?gid=0#gid=0
+
+expositor1b-6 = https://docs.google.com/spreadsheets/d/152ye_rD_iGdTfAI0BJfOyzPNjKP2tPyq_2-58BzG7_w/edit?gid=0#gid=0
+
+expositor1b-7 = https://docs.google.com/spreadsheets/d/1uDufANbN_T8at2x1XH48V7Om-fzYeTReWVIiiz_DxJg/edit?gid=0#gid=0
+
+expositor1b-8 = https://docs.google.com/spreadsheets/d/115KCHFIG-SoE5rGfy7W8BXoXjW5c60z0DVEIKXYf03g/edit?gid=0#gid=0
+
+expositor1b-9 = https://docs.google.com/spreadsheets/d/15Zdo9GblSZTXddFb3XoDrafFyew9BPe-Ey0Ep0NVw9U/edit?gid=0#gid=0
+
+expositor1b-10 = https://docs.google.com/spreadsheets/d/1GDtacb9nyn6VzDPyNlLhVW2Lkztxp0cUPzPmreiZLEE/edit?gid=0#gid=0
+
+expositor1b-11 = https://docs.google.com/spreadsheets/d/1xf9r-YGJ8Lkj_ZV2m7bVuLHKve4yWz40dboBgZGgthU/edit?gid=0#gid=0
+
+expositor1b-12 = https://docs.google.com/spreadsheets/d/15WKl16vRcjkR-BijStApUsAQF16rR1pvwAQO6NV9yno/edit?gid=0#gid=0
+
+expositor1b-13 = https://docs.google.com/spreadsheets/d/1JNIV7pVygeVvtQ-Nhm7GO8lRdBSQDgTh_tKvndE-8vc/edit?gid=0#gid=0
+
+expositor1b-14 = https://docs.google.com/spreadsheets/d/1WRlibL7A-8WHt-8UjUWg7sipF7cSKbJPPm0qWTLey2o/edit?gid=0#gid=0
+
+expositor1b-15 = https://docs.google.com/spreadsheets/d/19s__VlU8NlS_gLc1NPOVFp82cpqexrTmewU00uxz47g/edit?gid=0#gid=0
+
+expositor1b-16 = https://docs.google.com/spreadsheets/d/1fPrAdTTDZQlqYu1kr9wpS3PvJ_XowaKEFEuR-MK531I/edit?gid=0#gid=0
+
+expositor1b-17 = https://docs.google.com/spreadsheets/d/1VhkkRGWbGcz3wbhFcJiVh0ABlvwy_XyWVj6QHP3o8Mg/edit?gid=0#gid=0
+
+expositor1b-18 = https://docs.google.com/spreadsheets/d/1qdylKs1r-0EzKZica_H1F0rxI31uUq9CVcCpxq9_fQU/edit?gid=0#gid=0
+
+expositor1b-19 = https://docs.google.com/spreadsheets/d/1b_p3snyi7WFki4tHZllNj23TeFjia6xhtYMATz9yoTA/edit?gid=0#gid=0
+
+expositor1b-20 = https://docs.google.com/spreadsheets/d/1h28R7BYcCvABGV9xaKE1Rps91m-sJ8T4QnTRG-J6fVY/edit?gid=0#gid=0
+
+expositor1b-21 = https://docs.google.com/spreadsheets/d/1m-sM792Yf9dGlZh33W-DNWMdX9-rf5eolqUBWlbAnHc/edit?gid=0#gid=0
+
+expositor1b-22 = https://docs.google.com/spreadsheets/d/1CNXgegOV_UV5wGolnk9Cn5jGlgHLkihFdCQaBGre-rE/edit?gid=0#gid=0
+
+expositor1b-23 = https://docs.google.com/spreadsheets/d/1l0OLT2Klnt9XHCZY7CGTRCWLfITaXc6XuKZlrYprJAM/edit?gid=0#gid=0
+
+expositor1b-24 = https://docs.google.com/spreadsheets/d/1VCee1MVhkWufkIYPFcGBWixuXj34xP97fwOTlepy8r4/edit?gid=0#gid=0
+
+expositor1b-25 = https://docs.google.com/spreadsheets/d/17ijPpP_RnP2y0BnsAkv1n90QeXI9SUIyQoG0Ul68QoA/edit?gid=0#gid=0
+
+expositor1b-26 = https://docs.google.com/spreadsheets/d/1bqec4vw-OgDvH0UPyCt3aIe7wAbQ31KVT7ETJsO9nhw/edit?gid=0#gid=0
+
+expositor1b-27 = https://docs.google.com/spreadsheets/d/1l4JBjhOYr4_GYtzmuacEm-ot1xTotdOi2BFas2o1YK4/edit?gid=0#gid=0
+
+expositor1b-28 = https://docs.google.com/spreadsheets/d/12J85g8U67STJYcE_YKwWazYKifYH0856ppEN_ajz-uM/edit?gid=0#gid=0
+
+expositor1b-29 = https://docs.google.com/spreadsheets/d/1TEvZF7wp4kU6p-YQB0RImsR9YeaRGigISv772ic_S3U/edit?gid=0#gid=0
+
+expositor1b-30 = https://docs.google.com/spreadsheets/d/1CDq9AskvksqENBtpSCbghsqVYQYHCRwyFF55BB1wrqc/edit?gid=0#gid=0
+
+expositor1b-31 = https://docs.google.com/spreadsheets/d/1HwLiJQ7YncutxYhunrrSZv35PcCvu2nQlKXKlt7DTVk/edit?gid=0#gid=0
+
+expositor1b-32 = https://docs.google.com/spreadsheets/d/1OByIrnpVHDrmVSKCik4SgSxsfj0dASBqAVbn5e9DISU/edit?gid=0#gid=0
+
+expositor1b-33 = https://docs.google.com/spreadsheets/d/1MuVdojELG-JckNwzgD9WUYRiNLU3n3k9GsV4dd4-G_I/edit?gid=0#gid=0
+
+-- Expositor 2B -- 
+
+expositor2b-1 = https://docs.google.com/spreadsheets/d/1z_vI54kXjcrnKRzeIboCbIGsWI_v2au-_wgI8c8lswI/edit?gid=0#gid=0
+
+expositor2b-2 = https://docs.google.com/spreadsheets/d/1RUr3_-hCM5bVAdvyp5J8dbBCJAoYVZOwS5pJKJOU9BM/edit?gid=0#gid=0
+
+expositor2b-3 = https://docs.google.com/spreadsheets/d/1wO7vyDrDGASBDBmIs01-rufKnrPeLy9SXkISxJ1g9x0/edit?gid=0#gid=0
+
+expositor2b-4 = https://docs.google.com/spreadsheets/d/1bRUb6J58BtEf6XlWkALlaPXpTIQdfK8Giwecz8uOCeY/edit?gid=0#gid=0
+
+expositor2b-5 = https://docs.google.com/spreadsheets/d/1ZIhxrbhIRv7WmoRIXLh6ACCmCzBeqlNhXvBVCqhi1l4/edit?gid=0#gid=0
+
+expositor2b-6 = https://docs.google.com/spreadsheets/d/1A9m857_Hql_JLJQnBj9dV6s1EjIkSWFetuA66Epqeqw/edit?gid=0#gid=0
+
+expositor2b-7 = https://docs.google.com/spreadsheets/d/1NoAdxWlCNWxElzDZMI4C_P3iAxP1NM0uwDWD4hiH3B4/edit?gid=0#gid=0
+
+expositor2b-8 = https://docs.google.com/spreadsheets/d/1sTZbNAMbWaWgSH0Urf3BFdmKsNNCLF_foA243hyC-bY/edit?gid=0#gid=0
+
+expositor2b-9 = https://docs.google.com/spreadsheets/d/1xH4HFn_xBY1ytP54ysz9mj-ugWOQwoYS_Vfoo0Nz3i8/edit?gid=0#gid=0
+
+expositor2b-10 = https://docs.google.com/spreadsheets/d/1chm0mluU5pB8poUSYQU8I9xTSV5oopF8xO5vAcclcC4/edit?gid=0#gid=0
+
+expositor2b-11 = https://docs.google.com/spreadsheets/d/1IemGOi-57kapDIJWXVxXm343wzEOXzBvijn9PN7wr5Q/edit?gid=0#gid=0
+
+expositor2b-12 = https://docs.google.com/spreadsheets/d/1SIRSsy8djgbW7-ic49zC8oWTOd_5GB5DxglxO0GmwOI/edit?gid=0#gid=0
+
+expositor2b-13 = https://docs.google.com/spreadsheets/d/13OPJc1nbQpGORmLPVP2xEqOf8eRWHcRINo-DGmS0lRs/edit?gid=0#gid=0
+
+expositor2b-14 = https://docs.google.com/spreadsheets/d/1mOeH3AHWyp2Yb6DvvtneT4ll9HUFTbj8zdDkPKEERgw/edit?gid=0#gid=0
+
+expositor2b-15 = https://docs.google.com/spreadsheets/d/1O6xdY64H54n4fHk8QqO03fi3VOdfFoY4xVoAmHf9d74/edit?gid=0#gid=0
+
+expositor2b-16 = https://docs.google.com/spreadsheets/d/1rOuOnEjkVb8IzS7OCWCLw20hz7xudsYzlxcCUfTlSew/edit?gid=0#gid=0
+
+expositor2b-17 = https://docs.google.com/spreadsheets/d/1UHK_7pCJmd7hpzzlDYeuOsi-Uzax_fS9tu2dQDysXVE/edit?gid=0#gid=0
+
+expositor2b-18 = https://docs.google.com/spreadsheets/d/1O6JdxvA2JBJQ5GfadBPSiBngpkgwP0iP9oIAdqPr9ZU/edit?gid=0#gid=0
+
+expositor2b-19 = https://docs.google.com/spreadsheets/d/1fY1uxVm0MIMRF10KtoXjfEsYfl5uiU4v320ZFOGNQVk/edit?gid=0#gid=0
+
+expositor2b-20 = https://docs.google.com/spreadsheets/d/1B589X7Q-P5h2_hdawYx2g_HFyOEIzcD4gTpTL6dZy68/edit?gid=0#gid=0
+
+expositor2b-21 = https://docs.google.com/spreadsheets/d/1GqmHLJXMbyzwUOAvb83D3lgYNyfDtp51FA5oak9sHn0/edit?gid=0#gid=0
+
+expositor2b-22 = https://docs.google.com/spreadsheets/d/1uN_3cpViM4ppmk9hIDzPiw9Ibrhpt1gVO5AjMSiysqw/edit?gid=0#gid=0
+
+expositor2b-23 = https://docs.google.com/spreadsheets/d/1L8ihvdiWVMoHn3NQAVHctgmHpC8rV1afRz-0vjMZ46M/edit?gid=0#gid=0
+
+expositor2b-24 = https://docs.google.com/spreadsheets/d/1g1ltXO8XnPeOHx06VXQL1k0C63EfPR3oXtSmpbsZt4I/edit?gid=0#gid=0
+
+-- Expositor 3B -- 
+
+expositor3b-1 = https://docs.google.com/spreadsheets/d/1eEJIF_US8M3E44CZOwcghRbBO40piDg1ergubq84x1A/edit?gid=0#gid=0
+
+expositor3b-2 = https://docs.google.com/spreadsheets/d/1YEljigiMLll8xoQ1C5bp_HHBnlplOJgCm80XpFpaLw4/edit?gid=0#gid=0
+
+expositor3b-3 = https://docs.google.com/spreadsheets/d/1KbzeuCDncv1cOAX3i8lbeymCly2yCMtrn7esoD0kRd0/edit?gid=0#gid=0
+
+expositor3b-4 = https://docs.google.com/spreadsheets/d/1tDrL1ux1GFb2XYYNXKtTcW4TM_tVc0I6_sMFWug4xPY/edit?gid=0#gid=0
+
+expositor3b-5 = https://docs.google.com/spreadsheets/d/1Yk7aIo7IIeUPy7cbwLcuowYxMxZfgrTzkWHmMw_RfNI/edit?gid=0#gid=0
+
+expositor3b-6 = https://docs.google.com/spreadsheets/d/1q3rf5KJD2-n1B0GewrmUYrVocxMop-NxJg3443hpewk/edit?gid=0#gid=0
+
+expositor3b-7 = https://docs.google.com/spreadsheets/d/1tXJfpXvLS2RRRW9rkAK8GrHzEo_5wiWM5zEDY6PS8tg/edit?gid=0#gid=0
+
+expositor3b-8 = https://docs.google.com/spreadsheets/d/1NBjCb1OllAEI84xGYF0nUgQiZi3uXE2Ul3NUH2SZgcI/edit?gid=0#gid=0
+
+expositor3b-9 = https://docs.google.com/spreadsheets/d/1RhyQwXjnmebKGvE19fBxUVlhuWkOt7bBw-c25U644kY/edit?gid=0#gid=0
+
+expositor3b-10 = https://docs.google.com/spreadsheets/d/1D7psxOlzAL3c5quRoHZr5fEdC1pEXYsWVTMlCZgwWzo/edit?gid=0#gid=0
+
+expositor3b-11 = https://docs.google.com/spreadsheets/d/11uhlQH-Tu0p8ffw3pzSZBNhvka7ItM3oHcQa-9Xv6bE/edit?gid=0#gid=0
+
+expositor3b-12 = https://docs.google.com/spreadsheets/d/1bytQr7UaIz2Kmc2Va90GhSWeZROvriUDK2gcmwiuoX8/edit?gid=0#gid=0
+
+expositor3b-13 = https://docs.google.com/spreadsheets/d/17n0eDgQEHWNzRwgBP70wZ3EM0do4ozmv961R8FpgmxA/edit?gid=0#gid=0
+
+expositor3b-14 = https://docs.google.com/spreadsheets/d/18NA74afgm4ww5vyWJM29wjNC-gJdvZhDYR0l_a8jmcE/edit?gid=0#gid=0
+
+expositor3b-15 = https://docs.google.com/spreadsheets/d/1h3vCbXhsqGaMSADBmbC9Z46rvMme1HmWqSuLPnji8sY/edit?gid=0#gid=0
+
+expositor3b-16 = https://docs.google.com/spreadsheets/d/1UpPdJgaUuFExdNm8aDZjkYlglk6ADyOLCKc3gurJQzU/edit?gid=0#gid=0
+
+expositor3b-17 = https://docs.google.com/spreadsheets/d/1rDYlnhd555yY-uaBFa5Q4X3Dkgzxlq7dhOiwAnclMhc/edit?gid=0#gid=0
+
+expositor3b-18 = https://docs.google.com/spreadsheets/d/1wstGUkCIv9piWjw_We8ZXA36Z5g7XID7aRPC2daFjag/edit?gid=0#gid=0
+
+expositor3b-19 = https://docs.google.com/spreadsheets/d/1Eizmu8CjQ_kMJlMQLHfl4pIQa_0Zbs8YtPe_L3J2AfY/edit?gid=0#gid=0
+
+expositor3b-20 = https://docs.google.com/spreadsheets/d/1dgzY-k1kF6nf23eklzbZPiEsolGPAOvFECdejynrZvI/edit?gid=0#gid=0
+
+expositor3b-21 = https://docs.google.com/spreadsheets/d/1duR45f1SMrZ6SK8YKKShEVDqRkiFVXzUfeTjNaNEAA0/edit?gid=0#gid=0
+
+expositor3b-22 = https://docs.google.com/spreadsheets/d/1HSxD5v15sAneREiQCpXIG2PSwmBh3P9YXnSzMkLiPmc/edit?gid=0#gid=0
+
+expositor3b-23 = https://docs.google.com/spreadsheets/d/1Eov4iXhDXL6a-ckJhyWExMX9E0JR3xUwV16PegPQamM/edit?gid=0#gid=0
+
+expositor3b-24 = https://docs.google.com/spreadsheets/d/1ccx8x8uOI6H7E4lpZNtEYEpz9ve0oJADuYbrewwtrBA/edit?gid=0#gid=0
+
+-- Expositor 4B --
+
+expositor4b-1 = https://docs.google.com/spreadsheets/d/1YlQJKxFoQ9baPb5DroBkmbeUanhrHO_6zIE1_8oSi14/edit?gid=0#gid=0
+
+expositor4b-2 = https://docs.google.com/spreadsheets/d/17afHIln2tkElHDMt7nFkgjaLZprwywEMaEgXJnpiDc0/edit?gid=0#gid=0
+
+expositor4b-3 = https://docs.google.com/spreadsheets/d/1WGCztyxsZLxat8iaoNsMTxZfmQ2L9l7ttOZdSikZ9yU/edit?gid=0#gid=0
+
+expositor4b-4 = https://docs.google.com/spreadsheets/d/10sGME7YcbiivyyoictxVFre4g8nF_fXs/edit?gid=362518170#gid=362518170
+
+expositor4b-5 = https://docs.google.com/spreadsheets/d/1aZ8hQsKRe1GU8Fz4VI-nWO2i6fULQMr_/edit?gid=362518170#gid=362518170
+
+expositor4b-6 = https://docs.google.com/spreadsheets/d/12YgwwZEWNAUV4F0c8RkdY0Xa-Uchr3R-/edit?gid=1701411130#gid=1701411130
+
+expositor4b-7 = https://docs.google.com/spreadsheets/d/1koQdpTvolPX4UcFzQQHbzrRZpJRxtKnV/edit?gid=895809622#gid=895809622
+
+expositor4b-8 = https://docs.google.com/spreadsheets/d/1xSwZEAry_FNkO1wYj47rpHja5qt4f7A_/edit?gid=730180026#gid=730180026
+
+expositor4b-9 = https://docs.google.com/spreadsheets/d/1CuWD3HPqTNlxT8Lb3OjEygdTgqGpuVIU/edit?gid=1162649881#gid=1162649881
+
+expositor4b-10 = https://docs.google.com/spreadsheets/d/1H7EkLC_4WMNWlVF7JJLPHmxsKYJZuBy7/edit?gid=694398687#gid=694398687
+
+expositor4b-11 = https://docs.google.com/spreadsheets/d/1trUMVaZdquBH_eR9juo9ClwKGcpwiQku/edit?gid=612391326#gid=612391326
+
+expositor4b-12 = https://docs.google.com/spreadsheets/d/1-raTS_7PKLnkogO-0Z9OJ2nMp-JJDKRl/edit?rtpof=true&gid=1584582131#gid=1584582131
+
+expositor4b-13 = https://docs.google.com/spreadsheets/d/1LQ-Wo84gqcxAfIy2uCzNMtL-FaX_Lvm1/edit?gid=328341815#gid=328341815
+
+expositor4b-14 = https://docs.google.com/spreadsheets/d/1M8gUQmiYb5TF0FMCb8t063CHhyUQePtu/edit?gid=517209973#gid=517209973
+
+expositor4b-15 = https://docs.google.com/spreadsheets/d/1DAddhe6mNjlTLYtV30ZDBi-QeGA8On1y/edit?gid=2124351674#gid=2124351674
+
+expositor4b-16 = https://docs.google.com/spreadsheets/d/18MuppieKMF2l8VFJDRLq2B_qi1IC4noa/edit?gid=658128211#gid=658128211
+
+expositor4b-17 = https://docs.google.com/spreadsheets/d/19ytQHXiVaHepuW1UlBXoOgx5Xc6VOdrgyCmbs5ES4-o/edit?gid=0#gid=0
+
+expositor4b-18 = https://docs.google.com/spreadsheets/d/1VI1NyySApSYLECG_O7AVFv187tW-LruN9VaT-kd7Mug/edit?gid=0#gid=0
+
+expositor4b-19 = https://docs.google.com/spreadsheets/d/1ZV96xJ6YW44gcGd_ngBEa6PdfSE6XgC5BC_qkVW9G98/edit?gid=0#gid=0
+
+expositor4b-20 = https://docs.google.com/spreadsheets/d/1CPCM_Kngwbgu2c-NaKkcF7-lciHiKl-S-HkDNkiViNw/edit?gid=0#gid=0
+
+expositor4b-21 = https://docs.google.com/spreadsheets/d/1Dsgr61WKcwLDUjtKqK5SMGZz_8BCNl_kTfadlnbGQRM/edit?gid=0#gid=0
+
+expositor4b-22 = https://docs.google.com/spreadsheets/d/15vSmaQw4H2BBoXtt3KObDKkohkkJ-LNkpniAydgsC1o/edit?gid=0#gid=0
+
+expositor4b-23 = https://docs.google.com/spreadsheets/d/15I3KwoCrJVPRpUQ1tp3doFbnkYY2aLLthC03_MzvlAM/edit?gid=0#gid=0
+
+expositor4b-24 = https://docs.google.com/spreadsheets/d/1CWJpEW6aLrainWQZGIzKI6E5WFb1i2tSX9fk_uZOuSw/edit?gid=0#gid=0
+
+expositor4b-25 = https://docs.google.com/spreadsheets/d/1986HYuFWVTGN4z0KGq1rsFSfmQYaBs8_IrjLu1GmNwg/edit?gid=0#gid=0
+
+expositor4b-26 = https://docs.google.com/spreadsheets/d/1ZZyeuX8C4fN6lTl-ASwfZjsRA5vbKDuxMPxI3Tkn8fM/edit?gid=0#gid=0
+
+expositor4b-27 = https://docs.google.com/spreadsheets/d/1Q_X1SFncwYBkbxOD9j4NgZNovLtLPNW0Fnaspr8b0ps/edit?gid=0#gid=0
+
+expositor4b-28 = https://docs.google.com/spreadsheets/d/1TrS49Vv5G2X9qYhMRwSAKbAk-QkTAQvWxEQhmlHU34w/edit?gid=0#gid=0
+
+expositor4b-29 = https://docs.google.com/spreadsheets/d/165Wrr6F3CPGdbR7Fu28Bjn6CYY8o-1x66Xr1YSZLdC0/edit?gid=0#gid=0
+
+expositor4b-30 = https://docs.google.com/spreadsheets/d/1nOBrvwu6ykxp3eDijAN0TXcBs3t8R77MwVAMLeTb6ss/edit?gid=0#gid=0
+
+expositor4b-31 = https://docs.google.com/spreadsheets/d/1fJe4CsVqMUCMnEP3pWYkx5p1sS3ieO9MyU6B8Ts1GQs/edit?gid=0#gid=0
+
+expositor4b-32 = https://docs.google.com/spreadsheets/d/17Sw7Nepw9SCTJ2LniTohXoJ4mB-PXiAWJvgA2aer9Z8/edit?gid=0#gid=0
+
+expositor4b-33 = https://docs.google.com/spreadsheets/d/1_RCywwbV3lAuhFbLXxvCfhJJhl3l9CaME9QggnqevMk/edit?gid=0#gid=0
+
+-- Expositor 5B --
+
+expositor5b-1 = https://docs.google.com/spreadsheets/d/1TjWnmEvhr1AOd0-4TWb454fcLeeyfw9jumw35leITxE/edit?gid=0#gid=0
+
+expositor5b-2 = https://docs.google.com/spreadsheets/d/1zWyHQwzkKga5dncsoZo4s_oQ0u0BHpdzUypx1D6bv5A/edit?gid=0#gid=0
+
+expositor5b-3 = https://docs.google.com/spreadsheets/d/1wDOpKtPInxMLwZ3PFlvdCYzEoaoV0ec1nFoCI6z5-cU/edit?gid=0#gid=0
+
+expositor5b-4 = https://docs.google.com/spreadsheets/d/1v-PQjpUfGMPEXkW05RjDaIpGfQ294nQsVpfhXGZmFSM/edit?gid=0#gid=0
+
+expositor5b-5 = https://docs.google.com/spreadsheets/d/1oSRMszUGAdzJJKxKirdFWNSEq8TZwdQZyO0Gp_lPxAQ/edit?gid=0#gid=0
+
+expositor5b-6 = https://docs.google.com/spreadsheets/d/1fiKjr5mhgNz67LWQLkT5Er8edMLkoEHZZlu7lX9A3p0/edit?gid=0#gid=0
+
+expositor5b-7 = https://docs.google.com/spreadsheets/d/1fNT63Br_dc3jJaJQXtVhqMqd_BTackxlk7jtUlS7_WQ/edit?gid=0#gid=0
+
+expositor5b-8 = https://docs.google.com/spreadsheets/d/1eU4OrtUyfHhH7mrYxEQXs11Y2jhDcn_JmTbWEc95MgU/edit?gid=0#gid=0
+
+expositor5b-9 = https://docs.google.com/spreadsheets/d/1bza-A7qlLZXHW6JZyGXeg1OJVrnJ28jXWbGOsG-kkn4/edit?gid=0#gid=0
+
+expositor5b-10 = https://docs.google.com/spreadsheets/d/1_t_orYV52nCC9N1kY7q9svS-N_qk6ZYhu5vE7Yag3HA/edit?gid=0#gid=0
+
+expositor5b-11 = https://docs.google.com/spreadsheets/d/1_BFlDHmD2OUydXwocBqhQ6sWBRCtWh5DYlxBZbfU0og/edit?gid=0#gid=0
+
+expositor5b-12 = https://docs.google.com/spreadsheets/d/1ZAMB-nQ8GWHrLAyZTgX4CR6JAObvS4KKik07hHdvpVU/edit?gid=0#gid=0
+
+expositor5b-13 = https://docs.google.com/spreadsheets/d/1XGSaKOLuZaJ41H8vFQIDM6G5yIIKfRv2w-8Qf5ttHF0/edit?gid=0#gid=0
+
+expositor5b-14 = https://docs.google.com/spreadsheets/d/1QNuGLpPkvDKjRLHabD1PLA8-mCI6e9WkYo8OFtTzc3A/edit?gid=0#gid=0
+
+expositor5b-15 = https://docs.google.com/spreadsheets/d/1MunJqZ_mUD8PTDBb56Ywv9C1rRVCWIU2JeDRYC7tM4Y/edit?gid=0#gid=0
+
+expositor5b-16 = https://docs.google.com/spreadsheets/d/1DBdvQ1a1lFvdD0rjhrVeH4eAQYYrKZKg8-rjZx1c8rk/edit?gid=0#gid=0
+
+expositor5b-17 = https://docs.google.com/spreadsheets/d/1Gk-v1ZcCBSG9X4pOqQBZkW-VNTuJmX2_HX6V794Qo1M/edit?gid=0#gid=0
+
+expositor5b-18 = https://docs.google.com/spreadsheets/d/170SB8FFlpSJeR-4TXmy2dt7ax7SqOW3Tpth8sZI09VU/edit?gid=0#gid=0
+
+expositor5b-19 = https://docs.google.com/spreadsheets/d/164I2XSc9nnTk2DaeVmgbmV6HZECwRrpQobegQM2EkN8/edit?gid=0#gid=0
+
+expositor5b-20 = https://docs.google.com/spreadsheets/d/11ZLoBZTMS4ji4jg73g6v9UQ-WJ5d8nSEC9EwuJciDLg/edit?gid=0#gid=0
+
+-- Expositor 6B --
+
+expositor6b-1 = https://docs.google.com/spreadsheets/d/1TXGgz5zdAt2eYkp2L9TunDrzR292OMY8tUdodW1W71w/edit?gid=0#gid=0
+
+expositor6b-2 = https://docs.google.com/spreadsheets/d/1s-NZcKbYqwYA7BXl8k_7_e228Pb_MZPF1FkS2JxO3Sk/edit?gid=0#gid=0
+
+expositor6b-3 = https://docs.google.com/spreadsheets/d/1nKPQr5t2WxRG-lHjR1eQl103CoJxbnPMUsm5FVGXjVE/edit?gid=0#gid=0
+
+expositor6b-4 = https://docs.google.com/spreadsheets/d/1bDX9WCYRi-7b9lCRSDx2g4_16IqEffJ3J93qY55j2_4/edit?gid=0#gid=0
+
+expositor6b-5 = https://docs.google.com/spreadsheets/d/1Om1lfQFi8ttk38X96AuXvJ8Ghd9SX5Z06pFWIBqujQA/edit?gid=0#gid=0
+
+expositor6b-6 = https://docs.google.com/spreadsheets/d/1Myx4nS25rIImL9e26h71NZQnO48Z2hL7e0QrSFUTFDw/edit?gid=0#gid=0
+
+expositor6b-7 = https://docs.google.com/spreadsheets/d/1IaXHfR37ofQcAYJugss-z3z26YklFQDilWVfV4tJDO0/edit?gid=0#gid=0
+
+expositor6b-8 = https://docs.google.com/spreadsheets/d/1FBGoHyUKUtAlTR7tBaCLhfi12Y8P15I2L1JrocroVJI/edit?gid=0#gid=0
+
+expositor6b-9 = https://docs.google.com/spreadsheets/d/1BQNzyuaDmPpS1H-ctmzeECTCjTrtE8Qu2jH1qBha61k/edit?gid=0#gid=0
+
+expositor6b-10 = https://docs.google.com/spreadsheets/d/17S95aHAIHkiE_odloDxbzFQfdVrj3LUbKPfgYs5ew2k/edit?gid=0#gid=0
+
+expositor6b-11 = https://docs.google.com/spreadsheets/d/16FCvgGRHlsRD836laQ4AzSSnojP1q8XcX2Xvdup7xjI/edit?gid=0#gid=0
+
+expositor6b-12 = https://docs.google.com/spreadsheets/d/142b7VRBW5Y1RzNJDZaZlThDnB_oQcm6auMCpUaYOBmI/edit?gid=0#gid=0
+
+expositor6b-13 = https://docs.google.com/spreadsheets/d/13uB0mBFlwmlCkSX_mO71oUeqtn8XbskmbFXLYR9siRc/edit?gid=0#gid=0
+
+expositor6b-14 = https://docs.google.com/spreadsheets/d/1-c7Ydwa2JFrPz3BnlVkIE84KW6p-4cX7MiSSf9LM7A4/edit?gid=0#gid=0
+
+-- Expositor 7B --
+
+expositor7b-1 = https://docs.google.com/spreadsheets/d/1FoSRDAc7asp5pqhTV_KGZfamSRqYeybsDDpSTJIpmgE/edit?gid=0#gid=0
+
+expositor7b-2 = https://docs.google.com/spreadsheets/d/1T0Fc0zJb7XpAd7idx2898EyEC38jP7f1-6uVU9K6uzo/edit?gid=0#gid=0
+
+expositor7b-3 = https://docs.google.com/spreadsheets/d/1D0YosXSouQHO_IBYPWxUp0dQncmhJNYlVuCWIB6MuRg/edit?gid=0#gid=0
+
+expositor7b-4 = https://docs.google.com/spreadsheets/d/10K1OLeLuwPN4zmrNQ66-FiFmPEC4s6mZrq8Dlia1HIE/edit?gid=0#gid=0
+
+expositor7b-5 = https://docs.google.com/spreadsheets/d/1bwQq8dE-nv9VkFYJcllvEjKdG9JNH4JKE-NEFJWx3Vo/edit?gid=0#gid=0
+
+expositor7b-6 = https://docs.google.com/spreadsheets/d/1fljL2aj7LerTHi0tNg34K68GQIxyUZXUlq3BCPcOzC4/edit?gid=0#gid=0
+
+expositor7b-7 = https://docs.google.com/spreadsheets/d/1n1KYrLyQDgx4Y8EPboJnTlRZGFaSUs70zUvwXrMl1hI/edit?gid=0#gid=0
+
+expositor7b-8 = https://docs.google.com/spreadsheets/d/1I6jNCGVSuV_kxN8sNC8lMd42SbX05JvuUeGQD6bKDoo/edit?gid=0#gid=0
+
+expositor7b-9 = https://docs.google.com/spreadsheets/d/1tCA8CuqWcxAhnlLkxyTXxVZmaZa_lf0PLKdG_1N7PI4/edit?gid=0#gid=0
+
+expositor7b-10 = https://docs.google.com/spreadsheets/d/1GiC3kT_7bgGJcBHoZZHpdJ2zlUOp_urpZ386nVtLwIA/edit?gid=0#gid=0
+
+expositor7b-11 = https://docs.google.com/spreadsheets/d/1UiH0aBkmqrggyoSe24gBHzbCckeqQo3_fUwVuA7Dhbc/edit?gid=0#gid=0
+
+expositor7b-12 = https://docs.google.com/spreadsheets/d/17fz_pDSwgOkyjAmlb8YYDUshGvFanilfv82pZF5OdE0/edit?gid=0#gid=0
+
+expositor7b-13 = https://docs.google.com/spreadsheets/d/1IobYxCkNQqmcSixQK2mgUtIphJRo6ArgWrvqRdY2q50/edit?gid=0#gid=0
+
+expositor7b-14 = https://docs.google.com/spreadsheets/d/1hdKc2OAGLOmL2NXMNvyuonHc3PIQNRPEcCmhTQhQL7w/edit?gid=0#gid=0
+
+-- Expositor 8B -- 
+
+expositor8b-1 = https://docs.google.com/spreadsheets/d/1yI-jcAQPO8IDamRGppI7745vbAG64fBbDKd8tJD4bw8/edit?gid=0#gid=0
+
+expositor8b-2 = https://docs.google.com/spreadsheets/d/15sYq9RfD6Kz_CMQ5hJzoQXSnpcgtYd0sPAscTPsm5bY/edit?gid=0#gid=0
+
+expositor8b-3 = https://docs.google.com/spreadsheets/d/1egzwCmclugVub_0JNRMDyNFguPckne6sGWOWbnmDAuw/edit?gid=0#gid=0
+
+expositor8b-4 = https://docs.google.com/spreadsheets/d/1DKnUBnKjeA3m-XhumCt_TeTxLsgnS-s2ZyimSM6LPZw/edit?gid=0#gid=0
+
+expositor8b-5 = https://docs.google.com/spreadsheets/d/19omFhd-WjmR8OKG2kGC3hDmz6Xb1H_XUT6OaZ6L_vdc/edit?gid=0#gid=0
+
+expositor8b-6 = https://docs.google.com/spreadsheets/d/1D-uh13Ka7GHkfazhuKS2YyVBwdrlW3fYS00X9lplVws/edit?gid=0#gid=0
+
+expositor8b-7 = https://docs.google.com/spreadsheets/d/17r1-zGC9MQHG_7DulJ5kwAzTP0qr2fPRtCYKbh87prc/edit?gid=0#gid=0
+
+expositor8b-8 = https://docs.google.com/spreadsheets/d/1dlJLjufZpwtYnkI49bSf07kTM4ZzzgBHNu186sA0dxs/edit?gid=0#gid=0
+
+expositor8b-9 = https://docs.google.com/spreadsheets/d/1wJd5WPNuf7OFACYqyv5dcSW4r9ICccKBj_PAVZbQmU8/edit?gid=0#gid=0
+
+expositor8b-10 = https://docs.google.com/spreadsheets/d/16NNU9-0hohMtB0lxtFtHfFhBCIpeK5OIb920S5ZB6uE/edit?gid=0#gid=0
+
+expositor8b-11 = https://docs.google.com/spreadsheets/d/1oggWoXlgksvBYsl0Z5dDSuv2BqrSCBnyX2bfXtbXbuQ/edit?gid=0#gid=0
+
+expositor8b-12 = https://docs.google.com/spreadsheets/d/19UVntWO05kb_38YdOWi2XJMRRmWaM7uR5aoPQ7bSako/edit?gid=0#gid=0
+
+expositor8b-13 = https://docs.google.com/spreadsheets/d/1PRo9EVrbbvio0FQbciPydwPyXYcPSR2jnBWS7iF4rMc/edit?gid=0#gid=0
+
+expositor8b-14 = https://docs.google.com/spreadsheets/d/1jd_YlpqTYLgZ1K1RChllDl_pHzzVw2jIYvDnHJz6loI/edit?gid=0#gid=0
+
+-- Expositor 9B -- 
+
+expositor9b-1 = https://docs.google.com/spreadsheets/d/1kq9_Os9_FlLUqlZU8GvGcH8ymUp8tGn-uhEzpZdaJdQ/edit?gid=0#gid=0
+
+expositor9b-2 = https://docs.google.com/spreadsheets/d/1dvKBwnpmZYp-zkbQITrWnDQBx2y8_iGbuofHTC6sllA/edit?gid=0#gid=0
+
+expositor9b-3 = https://docs.google.com/spreadsheets/d/1ypgbpat33jkmX-FkYuMAXou-cKBTD7IgWjJOQPikaoc/edit?gid=0#gid=0
+
+expositor9b-4 = https://docs.google.com/spreadsheets/d/1Rjkhee2VZortnXkq8VDx7tcsG6VQpf3Olp4WRxKQucw/edit?gid=0#gid=0
+
+expositor9b-5 = https://docs.google.com/spreadsheets/d/1dsTVsv-blu3fJtFR19ZSfnj3nDYIYsG7GBGg0EvVHkE/edit?gid=0#gid=0
+
+expositor9b-6 = https://docs.google.com/spreadsheets/d/13W3aM_WD1acYSCvfnpgKf1jvPJGQuaGadPSthgqWu7s/edit?gid=0#gid=0
+
+expositor9b-7 = https://docs.google.com/spreadsheets/d/1QRBMBm5oRY-5Z0uPVGcahU-uX9SFd39s_xeP-cBBDuk/edit?gid=0#gid=0
+
+expositor9b-8 = https://docs.google.com/spreadsheets/d/16F9o3PqoChEgGemH5ZSI7xS2ANebX8lIthYxCcfjY4o/edit?gid=0#gid=0
+
+expositor9b-9 = https://docs.google.com/spreadsheets/d/1wuy44P6vpgsQb2kY7Yk1KPVCD1nVAX_28wK7TeO4H1o/edit?gid=0#gid=0
+
+expositor9b-10 = https://docs.google.com/spreadsheets/d/1_8zar2FyP515L0h6Cw1AAsp1ne7IMoLB65EZBCIEl8g/edit?gid=0#gid=0
+
+expositor9b-11 = https://docs.google.com/spreadsheets/d/1ckRh9vUDJiZQOC0s0W3AgQvQwhdMfZB4BcjrZlOVOsk/edit?gid=0#gid=0
+
+expositor9b-12 = https://docs.google.com/spreadsheets/d/1eIzjiIAjnOlGiffF-8MWScBfLGABRf6dulHlbn-j1Vg/edit?gid=0#gid=0
+
+expositor9b-13 = https://docs.google.com/spreadsheets/d/1qofUwq7vFk9VehaQnpecZmHKt0OlL6TAQsbSRKr0_M0/edit?gid=0#gid=0
+
+expositor9b-14 = https://docs.google.com/spreadsheets/d/1lOm2FLsz9Ruy6fo-KduaXYjp8ULMinWqInSM5cIt78w/edit?gid=0#gid=0
+
+-- Expositor 10B -- 
+
+expositor10b-1 = https://docs.google.com/spreadsheets/d/1xwuM2XXKg7PXfAE0JbvBDbVYFF15HS_l8KAKopIp8E0/edit?gid=0#gid=0
+
+expositor10b-2 = https://docs.google.com/spreadsheets/d/1yl4fCq5arTtV4uNuUHs3cn_Pee69Rd_2IqwDgdmmzi8/edit?gid=0#gid=0
+
+expositor10b-3 = https://docs.google.com/spreadsheets/d/1GWNV7mqz-7pv4NnpNtFiFfTwHZA57Y4Xa-4HuekbS4Q/edit?gid=0#gid=0
+
+expositor10b-4 = https://docs.google.com/spreadsheets/d/1lBuRt_wzWx_Le326g3GwAXXFOIo2Bm1W0Ls6vEpevDw/edit?gid=0#gid=0
+
+expositor10b-5 = https://docs.google.com/spreadsheets/d/1VxlG8qvXq6igogaajtPusgREIEntBlFC2-oyUzjNXrk/edit?gid=0#gid=0
+
+expositor10b-6 = https://docs.google.com/spreadsheets/d/1gmE_ebdQSaSlRWkajvdGa0I6ITzSTD0pj4NBn9bEnVQ/edit?gid=0#gid=0
+
+expositor10b-7 = https://docs.google.com/spreadsheets/d/1Plo2UsANruiSgxpj6akCTku9koFH30I1sFGJWRCTkpg/edit?gid=0#gid=0
+
+expositor10b-8 = https://docs.google.com/spreadsheets/d/1RsS3ADsQRunQvB__J7TJEru6mNXuOdpfGY-mXQ-Yt4Y/edit?gid=0#gid=0
+
+expositor10b-9 = https://docs.google.com/spreadsheets/d/1Xl1csktyBt1i6SKLFOF1OwbJlIWdeHVeMytKeTpFRpY/edit?gid=0#gid=0
+
+expositor10b-10 = https://docs.google.com/spreadsheets/d/1AwN6cUkg0EoYOC-kJxRpM6F63bgq2ajlBdJ5U4EcO2I/edit?gid=0#gid=0
+
+expositor10b-11 = https://docs.google.com/spreadsheets/d/1kihH2JujQcKKveDxF_d86hKVdsqBUEAZCqjM4x6-lB4/edit?gid=0#gid=0
+
+expositor10b-12 = https://docs.google.com/spreadsheets/d/1TH1SL1PmQyBgDuuDPNOvpWl9qNqIF5oNlektTILb8fM/edit?gid=0#gid=0
+
+expositor10b-13 = https://docs.google.com/spreadsheets/d/1P_Ow4eki-dI52eGjLsR8mPsq62azqvO0KjWRYZ4Msww/edit?gid=0#gid=0
+
+expositor10b-14 = https://docs.google.com/spreadsheets/d/1iFCnjW4rDCqe4B_qM6bjPLpYyzhYAbYrSzZIDzOuMqI/edit?gid=0#gid=0
+
+-- Expositor 11B -- 
+
+expositor11b-1 = https://docs.google.com/spreadsheets/d/18I2J6h13k9dqOloi8ZuIYwBB-1LrZs-vU_WbqwYgH2Y/edit?gid=0#gid=0
+
+expositor11b-2 = https://docs.google.com/spreadsheets/d/1eIJNndVgbOxt1lWA-zpCcspHfOpCuZVI-Gmwr_og1hA/edit?gid=0#gid=0
+
+expositor11b-3 = https://docs.google.com/spreadsheets/d/17y7YTVcZdrEy_LpitvfB1MA0d7hVTWt-hSpJOlU2pSA/edit?gid=0#gid=0
+
+expositor11b-4 = https://docs.google.com/spreadsheets/d/1jiZdLmsndRnaRYc6_KoNGcGI4rrlzVJLNau51oB1wtg/edit?gid=0#gid=0
+
+expositor11b-5 = https://docs.google.com/spreadsheets/d/1LUKEq65DlZ0G0T52qOEVT3GjbpPUO-1LyP5iOkTUAAg/edit?gid=0#gid=0
+
+expositor11b-6 = https://docs.google.com/spreadsheets/d/1ZTrGrRItom3ahDWWFdgDg_HO8N2l_nZtf49lAxDfjJg/edit?gid=0#gid=0
+
+expositor11b-7 = https://docs.google.com/spreadsheets/d/10BJB1qsuJJM_bE0F-IzyjUebIZBqSJC6nhNOWvXBK60/edit?gid=0#gid=0
+
+expositor11b-8 = https://docs.google.com/spreadsheets/d/1IsA3WxFnxNeP8IHv4vdN-jIDZ-NKupCLR7HmbFDPKjo/edit?gid=0#gid=0
+
+expositor11b-9 = https://docs.google.com/spreadsheets/d/1z01hcKA_QtBopJgVTwyCjEQHp4hGbNHvoHWDL60TPxQ/edit?gid=0#gid=0
+
+expositor11b-10 = https://docs.google.com/spreadsheets/d/1Hc0tAo5ERXQWQP53zRhdp3P75R9Z-Opr_WGw1QTBrXU/edit?gid=0#gid=0
+
+expositor11b-11 = https://docs.google.com/spreadsheets/d/1RgWZMLLkbw0fk42ElPvBVo2SAX-suP4JeWIV1VrHC2Q/edit?gid=0#gid=0
+
+expositor11b-12 = https://docs.google.com/spreadsheets/d/1EGJFVA8cUTMHR7caPnq86NYE2t4eXoX2MIOosqX4DYU/edit?gid=0#gid=0
+
+expositor11b-13 = https://docs.google.com/spreadsheets/d/1OeAd26dmdA6Mr0CmJ7gIXK1Gd0mmfvJSFallUIpHlcM/edit?gid=0#gid=0
+
+expositor11b-14 = https://docs.google.com/spreadsheets/d/1mSI6g6VCXs_tV81qgDk6f9GaTreZt67mBrXrwdxcUz8/edit?gid=0#gid=0
+
+expositor11b-15 = https://docs.google.com/spreadsheets/d/184vyh_pePi0Vxwelr4qVWQ97BzU32pWee3mO-HIMyxY/edit?gid=0#gid=0
+
+expositor11b-16 = https://docs.google.com/spreadsheets/d/1gBpS_zd8Uj7rj4R-2N1yC73jfEOGEh4Tjw0fg4pOr9o/edit?gid=0#gid=0
+
+expositor11b-17 = https://docs.google.com/spreadsheets/d/1_iq1iQnK1foDeHHlG-108RV8CdO2n9lUdB9W2Bmsfg0/edit?gid=0#gid=0
+
+-- Expositor 12B --
+
+expositor12b-1 = https://docs.google.com/spreadsheets/d/1IODRsLH7sK5jI3eT0ttIGzPvWB3TzIeax2it8w2Gg7Q/edit?gid=0#gid=0
+
+expositor12b-2 = https://docs.google.com/spreadsheets/d/1uD-edoCAIPd9R4Z2lAxABfoJcd_BhJtVepTKOTS8LWI/edit?gid=0#gid=0
+
+expositor12b-3 = https://docs.google.com/spreadsheets/d/1Nkja-lRSn2GG2id70q74dUAyFVyp13RrsJ4jO9LceTU/edit?gid=0#gid=0
+
+expositor12b-4 = https://docs.google.com/spreadsheets/d/1hBM7-4jLkcetZ4S-TUsFfx1bSGF4mXZ01HwSKrYecJw/edit?gid=0#gid=0
+
+expositor12b-5 = http://docs.google.com/spreadsheets/d/1bYxde1kXZL5pRfFZH2UwnFLsI8VlwuMgvRH9ukTKG60/edit?gid=0#gid=0
+
+expositor12b-6 = https://docs.google.com/spreadsheets/d/1Aj7ulhTy6Pf16YT-FgNtlI2RpnSVpJQKVJPNZ6fTqjI/edit?gid=0#gid=0
+
+expositor12b-7 = https://docs.google.com/spreadsheets/d/1dUI77WsKOtwHQeEkK82u737lW_v3SUnMdexb19immyg/edit?gid=0#gid=0
+
+expositor12b-8 = https://docs.google.com/spreadsheets/d/1cU0ud1TFCk0iPSEMSo3yNIsKlfW0TtpUBtQP3kmTeVQ/edit?gid=0#gid=0
+
+expositor12b-9 = https://docs.google.com/spreadsheets/d/11sGNXpy4u1now8_GLImu7HBEsy4r_Gn51OZSpLcgCBc/edit?gid=0#gid=0
+
+expositor12b-10 = https://docs.google.com/spreadsheets/d/118rJSwQpPiKxzxlQRPlUNwXXhALWQup5z-hSJPOOaN0/edit?gid=0#gid=0
+
+expositor12b-11 = https://docs.google.com/spreadsheets/d/1HueXcH-ZoW6ULBLUhfK80XRfxR6FkUip0iBsrmi4R5g/edit?gid=0#gid=0
+
+expositor12b-12 = https://docs.google.com/spreadsheets/d/1wVkG0YF-yNwYZTVCmg5i8d6DCViNCk91QhUNf0qIfKI/edit?gid=0#gid=0
+
+expositor12b-13 = https://docs.google.com/spreadsheets/d/1b3npMMO8aXnIcfhVAWqKN8Es9RbTgowb4G5agY5T7cI/edit?gid=0#gid=0
+
+expositor12b-14 = https://docs.google.com/spreadsheets/d/1MdT--iPzlQaH3-uO3_Yw6T-_GmEhvBV7AyRR3Ucc5_k/edit?gid=0#gid=0
+
+expositor12b-15 = https://docs.google.com/spreadsheets/d/1hoSK6SnHnnoyUhykKial9edTThN5nrYPL4qRk-x_iSY/edit?gid=0#gid=0
+
+expositor12b-16 = https://docs.google.com/spreadsheets/d/1-Y0ImXsH65kALIGuqvEWIsacVZenesQm8Pxaelka594/edit?gid=0#gid=0
+
+expositor12b-17 = https://docs.google.com/spreadsheets/d/1uxKnDTBP5J2Q9gHOXVaylU5e6Z68bqBO-aBEqWg3Mkc/edit?gid=0#gid=0
+
+expositor12b-18 = https://docs.google.com/spreadsheets/d/1uxKnDTBP5J2Q9gHOXVaylU5e6Z68bqBO-aBEqWg3Mkc/edit?gid=0#gid=0
+
+expositor12b-19 = https://docs.google.com/spreadsheets/d/1Im_56pF06-lSgIjFe4hK3Jdz-m50GNAMQZ2Uc2B6bqY/edit?gid=0#gid=0
+
+expositor12b-20 = https://docs.google.com/spreadsheets/d/1nH1ZXIizKzGCIgMQ6yWNhOlOe9Xon6abzqhSoGq86XE/edit?gid=0#gid=0
+
+-- Expositor 13B -- 
+
+expositor13b-1 = https://docs.google.com/spreadsheets/d/1ZNFJ0tGoFa24y661niFqfbLuPmPh8MKTfxKMpsz8M7w/edit?gid=0#gid=0 
+
+expositor13b-2 = https://docs.google.com/spreadsheets/d/1-PWjzvWg990JuyyI2GvVoYOMEt5zh7DmjaFityxHWjA/edit?gid=0#gid=0 
+
+expositor13b-3 = https://docs.google.com/spreadsheets/d/1Yl4lPaVpLXRa1ooki_cOTnACtYAvnCyYKoF_Us6msHY/edit?gid=0#gid=0 
+
+expositor13b-4 = https://docs.google.com/spreadsheets/d/1UupVR0iQYPZxvQvhxKAXIGlPDOlBnfeNCUgeRCaVrAA/edit?gid=0#gid=0 
+
+expositor13b-5 = https://docs.google.com/spreadsheets/d/1V5k4Ka8WQu6yAtzjuju_FtuquhTC-Ivt-1ogPEbTX34/edit?gid=0#gid=0 
+
+expositor13b-6 = https://docs.google.com/spreadsheets/d/1AGGnWighCfSUwp62E1SSOu_Q0V4urMlAXZHUq9w9fqs/edit?gid=0#gid=0 
+
+expositor13b-7 = https://docs.google.com/spreadsheets/d/1aY9lKgWHesJPg3PNw2xZ-KpHgR5dIl_QmtMHIIT9gm0/edit?gid=0#gid=0 
+
+expositor13b-8 = https://docs.google.com/spreadsheets/d/1vZ1_aPsN9tw7JOSePwoPd0jL8J9J4PIEoPU_qwm_DhE/edit?gid=0#gid=0 
+
+expositor13b-9 = https://docs.google.com/spreadsheets/d/1x8d-Ue_z4LuMvFU7KlKjHFKmUGAYy_qnKILF4-Wd5bY/edit?gid=0#gid=0 
+
+expositor13b-10 = https://docs.google.com/spreadsheets/d/1UQBXSlni_XtXUzDi-1rvFR9UA8h0VXDg8evet8bfLLg/edit?gid=0#gid=0 
+
+expositor13b-11 = https://docs.google.com/spreadsheets/d/1Bfr5PJdsBa5xMv_zptIgYlpno4UQN9JOJNF5tLfH4uA/edit?gid=0#gid=0
+
+expositor13b-12 = https://docs.google.com/spreadsheets/d/1CPrAt1d8RhXDDAlgv0iwFQJxDFBGJEGrBvgpm9_Bt20/edit?gid=0#gid=0 
+
+expositor13b-13 = https://docs.google.com/spreadsheets/d/1iwB_uiVkx6KCm20NDeW6PS7IrMmSgLK8un9Zn5wF-2g/edit?gid=0#gid=0 
+
+expositor13b-14 = https://docs.google.com/spreadsheets/d/1AxX1NuUKMHsElyhzBc71tsW7Scv0Rs5ZmYs9fX5kyQY/edit?gid=0#gid=0 
+
+expositor13b-15 = https://docs.google.com/spreadsheets/d/1sIMauKuM3efyku_kIsXCsaKXJ5D353bTFuV4seivNq8/edit?gid=0#gid=0 
+
+expositor13b-16 = https://docs.google.com/spreadsheets/d/1FmDYHeUEZoeEqFkP_go5xGTpHVtv4p7evBw0udp8HyQ/edit?gid=0#gid=0 
+
+expositor13b-17 = https://docs.google.com/spreadsheets/d/1rvUc3mjUvl6KuspLCizW8Ust0OLosxX4S8ut834nkmw/edit?gid=0#gid=0 
+
+expositor13b-18 = https://docs.google.com/spreadsheets/d/1FW9ItUAouJyc8BbMVpIDaNAxjv-Nhgts8FAhxRP5M10/edit?gid=0#gid=0 
+
+expositor13b-19 = https://docs.google.com/spreadsheets/d/1mQ57NCq9KxUMSLYzZL9Y4Otko9TpKMXQdMckpPHV-bI/edit?gid=0#gid=0 
+
+expositor13b-20 = https://docs.google.com/spreadsheets/d/1eJwgjNYN6_N_CKLvwNJh0c0OlztFjfl4Ei5VytyATCQ/edit?gid=0#gid=0
+
+-- Expositor 14B -- 
+
+expositor14b-1 = https://docs.google.com/spreadsheets/d/191SdzoB492PyxLC1HsPiBD3QQs4JogT_eXklMPEaggc/edit?gid=0#gid=0
+
+expositor14b-2 = https://docs.google.com/spreadsheets/d/1SOuDrZzVE8gXfHPPn4VNK0TKEYnmTyArafK6ZkZz94I/edit?gid=0#gid=0
+
+expositor14b-3 = https://docs.google.com/spreadsheets/d/1DXjlfJk5ObUkakWODAgROPr8yP69iRe7gcm7Upkah8o/edit?gid=0#gid=0
+
+expositor14b-4 = https://docs.google.com/spreadsheets/d/1ncsCqDzlp-ieZzQOAOfhaRcWgZ904ECV1HB3i5UVnyg/edit?gid=0#gid=0
+
+expositor14b-5 = https://docs.google.com/spreadsheets/d/1FYWQihz8xPvOdXmHvmbVla_N72S8elLUy2e8BcjI7Qo/edit?gid=0#gid=0
+
+expositor14b-6 = https://docs.google.com/spreadsheets/d/1fQwKDLyAN0p9p3f6ZeDI6fNUXQjVR_pGN-l-qynty2E/edit?gid=0#gid=0
+
+expositor14b-7 = https://docs.google.com/spreadsheets/d/1cu0rwQX41tNZrBmvsYVLKadMeo2xTPDkfFr50Vmw3ew/edit?gid=0#gid=0
+
+expositor14b-8 = https://docs.google.com/spreadsheets/d/1hbXS9hOMbtL8SvHUsZMdpCuPiKai_aZqn9vL3rMT0wo/edit?gid=0#gid=0
+
+expositor14b-9 = https://docs.google.com/spreadsheets/d/1azgVo6-82oUIj3pwEHHT69kKQxgHCzw4GPisRFBm7rM/edit?gid=0#gid=0
+
+expositor14b-10 = https://docs.google.com/spreadsheets/d/1S0_IAzMouvon1QnZLn-PNCNO7v3AUOcLf803FQH785M/edit?gid=0#gid=0
+
+expositor14b-11 = https://docs.google.com/spreadsheets/d/1mc1x2BvBijMz-5Qo3pj3VxK9ZMW2suxAtaU2xZ4GZhs/edit?gid=0#gid=0
+
+expositor14b-12 = https://docs.google.com/spreadsheets/d/10H-lS-R5OLVunQ1wbBGICUbngweZST155dc9jlS_uxc/edit?gid=0#gid=0
+
+expositor14b-13 = https://docs.google.com/spreadsheets/d/1nNEn9TCkm-_WHmnMtGuUysrH865gtpdKhVj6bvtgodw/edit?gid=0#gid=0
+
+expositor14b-14 = https://docs.google.com/spreadsheets/d/17Wq7jNwQTzLMuJUO69Z3b83r50SKUAbDkP-OjT2mZZk/edit?gid=0#gid=0
+
+expositor14b-15 = https://docs.google.com/spreadsheets/d/1t6ixdLxGmlz7wuXpsySyf2EAsXyaG6dHRI_SP1eoXAc/edit?gid=0#gid=0
+
+expositor14b-16 = https://docs.google.com/spreadsheets/d/1fAZ-FNmCVknGOtVotpnhExTG4v5K_ko_nSNNlYnur9Y/edit?gid=0#gid=0
+
+expositor14b-17 = https://docs.google.com/spreadsheets/d/1zNzeHCJTRkh-VV47Qhg9bTXIEdjs4By6KKIXnPJq1lU/edit?gid=0#gid=0
+
+expositor14b-18 = https://docs.google.com/spreadsheets/d/1fScT70YyXRTUZz1NuJNB7bPIHcw-mcvBq4okHWhc508/edit?gid=0#gid=0
+
+expositor14b-19 = https://docs.google.com/spreadsheets/d/1f-kKYn10OGWZ665xUBiM-NR4QhB0QiOdQ2I7RKnEe4o/edit?gid=0#gid=0
+
+expositor14b-20 = https://docs.google.com/spreadsheets/d/1nC-yArx4jps4Rf3gMsBQwt8TyK_nYM-jVxbVPgp6ZwE/edit?gid=0#gid=0
+
+expositor14b-21 = https://docs.google.com/spreadsheets/d/1ZRjMA4W2cTPUzwFVX9fEuwVTaKVY9cRIfWB9dI7uZzc/edit?gid=0#gid=0
+
+expositor14b-22 = https://docs.google.com/spreadsheets/d/1HmEtJAn1Ys0EScfCKMbuMkFHTjW8-HBlgr44NXZutno/edit?gid=0#gid=0
+
+expositor14b-23 = https://docs.google.com/spreadsheets/d/1g-CywemmcZcf3cf2WDlG0VD5UGqzVIkqVF-_eGpb7Vg/edit?gid=0#gid=0
+
+expositor14b-24 = https://docs.google.com/spreadsheets/d/1p62XiK-9H5GJeHuhmJI3sgRBfg8Dq6I0Zdnw9_zqljg/edit?gid=0#gid=0
+
+expositor14b-25 = https://docs.google.com/spreadsheets/d/1WuW2mzVJrMryKZOehy5JQIEpygJV4QiLElFO6EYTB6k/edit?gid=0#gid=0
+
+expositor14b-26 = https://docs.google.com/spreadsheets/d/1lAYlZVcm_1aEfcH2D4QWkrgmrICcIpMcabwE6JRiSXA/edit?gid=0#gid=0
+
+expositor14b-27 = https://docs.google.com/spreadsheets/d/1G8aLH2HOyOw2Ve4XQea2p5_tm-Rcse0i_dpZBUXR7yI/edit?gid=0#gid=0
+
+expositor14b-28 = https://docs.google.com/spreadsheets/d/1qSWO-i-vGgQPiDVMrB6Gvcyor928ifrFFohevz4umxA/edit?gid=0#gid=0
+
+expositor14b-29 = https://docs.google.com/spreadsheets/d/1t4c_kxPDvKUbOe5EDe3X-HiUNd4pzZC--Dc6ihWklWI/edit?gid=0#gid=0
+
+expositor14b-30 = https://docs.google.com/spreadsheets/d/1H4C-bbVKOReJo8YAgI_ssoSwF3J4PIoQhXtyD6gdoDU/edit?gid=0#gid=0
+
+expositor14b-31 = https://docs.google.com/spreadsheets/d/1Yv7br7bV6KjDVpxmYT5gJWfDXpmFBQkfiDfQ4c0xgAc/edit?gid=0#gid=0
+
+-- Expositor 15B -- 
+
+expositor15b-1 = https://docs.google.com/spreadsheets/d/1dHlETh1br9Tr4GtPiO2DGOWs9oCCElqLvNwpkQC178k/edit?gid=0#gid=0
+
+expositor15b-2 = https://docs.google.com/spreadsheets/d/185YzmGUs4I-zc9tvvCG4_m54CGCGvGr9xrMI56wMtDg/edit?gid=0#gid=0
+
+expositor15b-3 = https://docs.google.com/spreadsheets/d/1kH3PXBCGVxEZ7zVf1WgHDBwlAOO3ezaJmvfRNqn1jaM/edit?gid=0#gid=0
+
+expositor15b-4 = https://docs.google.com/spreadsheets/d/1hxjpHh2zxyrkMX54QSW_w7GyuCEe5menjYiG89W9ykA/edit?gid=0#gid=0
+
+expositor15b-5 = https://docs.google.com/spreadsheets/d/1tqdMcE3WP7v8CWdj9aIz5CHENxWazJfo0L8byKG0d20/edit?gid=0#gid=0
+
+expositor15b-6 = https://docs.google.com/spreadsheets/d/1osrBLjrdTHN8NIoysNmy0LPp1hWqA_i8AXpxtHewDqU/edit?gid=0#gid=0
+
+expositor15b-7 = https://docs.google.com/spreadsheets/d/1AgJhISY97kpT5EGdd9lvnCRrORrE0GfLN5PyBRTBf2Y/edit?gid=0#gid=0
+
+expositor15b-8 = https://docs.google.com/spreadsheets/d/1wSl_M_wMaljBXOIJsIz-7ehqhSedLL3wEFfvYoimwqE/edit?gid=0#gid=0
+
+expositor15b-9 = https://docs.google.com/spreadsheets/d/1HAkzgcixIVsIeEETTMFz3VbIXCC_CHn6K19aiN6ZAeU/edit?gid=0#gid=0
+
+expositor15b-10 = https://docs.google.com/spreadsheets/d/17dZ8VrGBAFWi4oQjYirbpgD6B0UCcyL_-zWHaq_JqO0/edit?gid=0#gid=0
+
+expositor15b-11 = https://docs.google.com/spreadsheets/d/1EOMYacoEfjxksjx54Ivcb2PS91PWwTjn265z_Zegj-k/edit?gid=0#gid=0
+
+expositor15b-12 = https://docs.google.com/spreadsheets/d/1KSaHp-6_SuY4Y0u3pzMSb1mLLOzNh1SpWA982_mFFbg/edit?gid=0#gid=0
+
+expositor15b-13 = https://docs.google.com/spreadsheets/d/1qp_pVZ_V2yK0-PUGid3z4dXeUzp74yVEK-5gYXgV-0k/edit?gid=0#gid=0
+
+expositor15b-14 = https://docs.google.com/spreadsheets/d/1EM3u-L3EbQg0UQtxvV-eKVQb57UlpzTt9rA4cbUeZIU/edit?gid=0#gid=0
+
+expositor15b-15 = https://docs.google.com/spreadsheets/d/1rqbvs2_iJIugDmluY68GBakoD5kexDwVJfKY7J064js/edit?gid=0#gid=0
+
+expositor15b-16 = https://docs.google.com/spreadsheets/d/1in4WOSFe9D3hLlkSEHA15yeZSqzL2oKmKlMxCHa6siE/edit?gid=0#gid=0
+
+expositor15b-17 = https://docs.google.com/spreadsheets/d/1t0qDidC7_wI8V0wS-tHZr7SlHRse5WpxIZ1ToWa7qn8/edit?gid=0#gid=0
+
+expositor15b-18 = https://docs.google.com/spreadsheets/d/1djC1n2EzTzKEaExRUPRT_qyBEeakcZpTTttjEpzAS7I/edit?gid=0#gid=0
+
+expositor15b-19 = https://docs.google.com/spreadsheets/d/1G91FpEoTLKH143TAEtKtU-6H10hH4uvTUU1Z3utE3u8/edit?gid=0#gid=0
+
+expositor15b-20 = https://docs.google.com/spreadsheets/d/1qhtIQfVWJoM_29rOgGlTH6IHiidV9-W6YgEyoPxH6Yk/edit?gid=0#gid=0
+
+expositor15b-21 = https://docs.google.com/spreadsheets/d/1-3Sv0yvhR3W5ixUFUZ-_OHIRQLPkjb5EgT1WD8bNRis/edit?gid=0#gid=0
+
+expositor15b-22 = https://docs.google.com/spreadsheets/d/1f7e1oZIi7RM0lt-Lw6S6aRwQ0eZu3b2bcA-RwUfct2c/edit?gid=0#gid=0
+
+expositor15b-23 = https://docs.google.com/spreadsheets/d/1PtV7u-SShHr08QYEaJYsO7cHJEVIjLhdr5H6Wqx9MrQ/edit?gid=0#gid=0
+
+expositor15b-24 = https://docs.google.com/spreadsheets/d/1W_cs312qfu9H-NW0-1KvfTIrJPRDryh8DW4jGsIH-hM/edit?gid=0#gid=0
+
+expositor15b-25 = https://docs.google.com/spreadsheets/d/15-jGH6IA_zlg5XPGmX-F0_8gp7JDIdmw-jv89-zOJkU/edit?gid=0#gid=0
+
+expositor15b-26 = https://docs.google.com/spreadsheets/d/11KQgwJdO3NU9sNYzKQGVPn4tgemT5OydvPuAEx99FTo/edit?gid=0#gid=0
+
+expositor15b-27 = https://docs.google.com/spreadsheets/d/1AM7ZkuNiLMPloiDjmM5XtRoRhtWjNJQfqDa1TQY5FYE/edit?gid=0#gid=0
+
+expositor15b-28 = https://docs.google.com/spreadsheets/d/1ueGogzeoEd-4r5xyh6qvwVSC5nMfK4RNy90YmoIYvOI/edit?gid=0#gid=0
+
+expositor15b-29 = https://docs.google.com/spreadsheets/d/1svW3dz4q8JTu9Xda9wSiw6ADFBOI0LsRqArwEPC9lxI/edit?gid=0#gid=0
+
+expositor15b-30 = https://docs.google.com/spreadsheets/d/1nIP9P7FsQbDAUXLjVWUAuyGxczz2RfNw7W1b_XfpjXw/edit?gid=0#gid=0
+
+expositor15b-31 = https://docs.google.com/spreadsheets/d/1NdOpLVy-o9IrGQ0QRFbZ_J632-HDTbJ9TMmFv2sOm1Q/edit?gid=0#gid=0
+
+-- Expositor 16B -- 
+
+expositor16b-1 = https://docs.google.com/spreadsheets/d/1x5wXV8J4PpflX3oMSSIfcXDsZYTK3_x47u5pXpPG4q0/edit?gid=0#gid=0
+
+expositor16b-2 = https://docs.google.com/spreadsheets/d/1axoHdUbrXjyoCBMvsnImPB-Qk76hg8l39ILXGFXmhMA/edit?gid=0#gid=0
+
+expositor16b-3 =https://docs.google.com/spreadsheets/d/12CSZUkA6nj0YwAzEd97P-TiZTN-785knUaLuKRMjbl8/edit?gid=0#gid=0
+
+expositor16b-4 = https://docs.google.com/spreadsheets/d/1iZeuE_Hsi1xBdShSzARoeeUuIuKEYDtaWjYMMZTjmdw/edit?gid=0#gid=0
+
+expositor16b-5 = https://docs.google.com/spreadsheets/d/1mDkWY5JFx9Wi8_XZYYUslsfTqfxxolbIj8ZwMNpdDPo/edit?gid=0#gid=0
+
+expositor16b-6 = https://docs.google.com/spreadsheets/d/1ivyDvHTLZ_i93TgNl8dAujSEHm1al-ov87ittpMvHAk/edit?gid=0#gid=0
+
+expositor16b-7 = https://docs.google.com/spreadsheets/d/1_0ei5zR8xT0sOh33HXAqSQtFWoKKkAQIvcOqU9UukBg/edit?gid=0#gid=0
+
+expositor16b-8 = https://docs.google.com/spreadsheets/d/1O_5exCh2RJb_nSpgGPWpfHaxUbvvATnUVPCjd_Wc2eA/edit?gid=0#gid=0
+
+expositor16b-9 = https://docs.google.com/spreadsheets/d/1383_AAVDQU0INymn2nIO2ZiCOPpNmOK6A0MFzUjOh6k/edit?gid=0#gid=0
+
+expositor16b-10 = https://docs.google.com/spreadsheets/d/1ZlewWK5sh1TW6miMVdj-uXTkCBvyXpKQB8iv-q-GZMs/edit?gid=0#gid=0
+
+expositor16b-11 = https://docs.google.com/spreadsheets/d/1zuqLySKvuQ1HCfoMcUj0yKoJo2OBuDiDQjVv9Z3ooLY/edit?gid=0#gid=0
+
+expositor16b-12 = https://docs.google.com/spreadsheets/d/1VJhVmIuJdKZb8pRPeaa7BY5dm7xXYfXkbQLLLGymoag/edit?gid=0#gid=0
+
+expositor16b-13 = https://docs.google.com/spreadsheets/d/1ml4Sm_oWofz-ipWBeqLUgoXCC-eOwHI0mBs_dUCM4Ss/edit?gid=0#gid=0
+
+expositor16b-14 = https://docs.google.com/spreadsheets/d/1Ao9id0ORPqOU-wkHG4gTB2JiCaQdgEpJ8DFhrbIx1RM/edit?gid=0#gid=0
+
+expositor16b-15 = https://docs.google.com/spreadsheets/d/19f7sjUb3Ax1mkAFnQjtmL6pDLpoOpE9WmwLL06seY_M/edit?gid=0#gid=0
+
+expositor16b-16 = https://docs.google.com/spreadsheets/d/1NehEhBod0FEktQgyH3B6EEVHYMpaynuX4jf_AVi6Uhk/edit?gid=0#gid=0
+
+expositor16b-17 = https://docs.google.com/spreadsheets/d/1RBCesLSURgZlqQZnWMiorJ_Psx88u6oABrwXQqXnMeE/edit?gid=0#gid=0
+
+expositor16b-18 = https://docs.google.com/spreadsheets/d/1HPr0uDK5GghakvBTwlzOyCJr9AXSOojNLKx6fokF5cI/edit?gid=0#gid=0
+
+expositor16b-19 = https://docs.google.com/spreadsheets/d/15vhgSxkM-KXXHr9tlOrltPZOMqx8xsNU6ciSFbCLkaw/edit?gid=0#gid=0
+
+expositor16b-20 = https://docs.google.com/spreadsheets/d/13DN3s0QKbN0oYBxtiVP_kAehCnMEf3m0r0o1OZUbJ5g/edit?gid=0#gid=0
+
+expositor16b-21 = https://docs.google.com/spreadsheets/d/1m8_Y3xfAg7cBLrokUgiVeWyamaU93oHWHUzz4RMpBEQ/edit?gid=0#gid=0
+
+expositor16b-22 = https://docs.google.com/spreadsheets/d/1HzdBisQhQBhxaL_9T-XeciW0MgGj7aZNoRV6I66bXho/edit?gid=0#gid=0
+
+expositor16b-23 = https://docs.google.com/spreadsheets/d/1FY3hLo8Jv-T0hhmXYQrYrc_x1bB0z3k--9mi7XXypvk/edit?gid=0#gid=0
+
+expositor16b-24 = https://docs.google.com/spreadsheets/d/1eq2rTPGkFKVl1abny5LaSRl_yrkF7KTKnJ4gpE_-rVk/edit?gid=0#gid=0
+
+expositor16b-25 = https://docs.google.com/spreadsheets/d/1INBcgy7qcsfBxt6dn59NPP_fHrnwYXwCCB193g-u_Jw/edit?gid=0#gid=0
+
+expositor16b-26 = https://docs.google.com/spreadsheets/d/1QqHtUxgG8k8hfSAcJPmRCzqtWx3Xi3WY6fxBWdwEtRs/edit?gid=0#gid=0
+
+expositor16b-27 = https://docs.google.com/spreadsheets/d/1w8Zs58SZ98q9kP1fBFEcvTfEp4wvAaoIS6XlQbv-MW4/edit?gid=0#gid=0
+
+expositor16b-28 = https://docs.google.com/spreadsheets/d/1rXM4J00M-RO6AHa6mwWBF6doxAYMC9Te6Zab_P8daiU/edit?gid=0#gid=0
+
+expositor16b-29 = https://docs.google.com/spreadsheets/d/1wWE0IUBmhRqS5kOij1ElMLwcwqRz3Vt15n6uVVjWESM/edit?gid=0#gid=0
+
+expositor16b-30 = https://docs.google.com/spreadsheets/d/1I8da7VV0TpJcgbMXY9mtrevhsTdvNaJ3jeq4I1v-il4/edit?gid=0#gid=0
+
+expositor16b-31 = https://docs.google.com/spreadsheets/d/1k1sHVgP2HG50crfardHDL0Z82cjpbk9hp14gkObOtN8/edit?gid=0#gid=0
+
+expositor16b-32 = https://docs.google.com/spreadsheets/d/1TIju3fxW7heEJ8F_2Zpkfv0hNHu3xUZCS4_72pargxI/edit?gid=0#gid=0
+
+expositor16b-33 = https://docs.google.com/spreadsheets/d/1mMKtrIQ8X74ypC4ewKG5UgK2HBWdJFoHhnMXyDcVfII/edit?gid=0#gid=0
+
+-- Expositor 17B --
+
+expositor17b-1 = https://docs.google.com/spreadsheets/d/1-C5ZvBSlGetuonVta9KPqHur4sE7yYNWrmxkpfulEvQ/edit?gid=0#gid=0
+
+expositor17b-2 = https://docs.google.com/spreadsheets/d/1omzoyXfdMAYnyGJh2fdnY5Pp0tClv9Nav_TZj-BOi2w/edit?gid=0#gid=0
+
+expositor17b-3 = https://docs.google.com/spreadsheets/d/1yQxCdHJuQa_xhNASzWIWLSdT2Z9ZhIta8Q3IwBNMUHo/edit?gid=0#gid=0
+
+expositor17b-4 = https://docs.google.com/spreadsheets/d/18llimtws4mXmTOpu96CynSgpmtH8-4QI4iJc1lvLaSM/edit?gid=0#gid=0
+
+expositor17b-5 = https://docs.google.com/spreadsheets/d/1Uw7oKog5_pKDa-sgxfRfTDuvwsboJSAwhufDN8jnFek/edit?gid=0#gid=0
+
+expositor17b-6 = https://docs.google.com/spreadsheets/d/12ianwO7vNs5Ko9jLKksrqLleMuioAcvtXF2uMNWRJuw/edit?gid=0#gid=0
+
+expositor17b-7 = https://docs.google.com/spreadsheets/d/1zLbNZHINglxMz111C4SoNKOI14Il-yBWh6kjTGQ95WA/edit?gid=0#gid=0
+
+expositor17b-8 = https://docs.google.com/spreadsheets/d/1tmcZrdnCpgmxw9CeVVJ7ilGp48UdlNDHQ0ETin-NvIA/edit?gid=0#gid=0
+
+expositor17b-9 = https://docs.google.com/spreadsheets/d/1ZkaUGYPIKErqZEitLWipxFi-9wcyNfU2oiqNHTI02ZQ/edit?gid=0#gid=0
+
+expositor17b-10 = https://docs.google.com/spreadsheets/d/1NOZohPYS2HbW5r6aDSBvJxpa1rspt3pJgPJfGOY1XD8/edit?gid=0#gid=0
+
+expositor17b-11 = https://docs.google.com/spreadsheets/d/1JOtnhGbxiXh37DIypEzMWKPHLXSzH9NKhRuCix6NWbc/edit?gid=0#gid=0
+
+expositor17b-12 = https://docs.google.com/spreadsheets/d/1NeXyntfS7WATPlXIA9U5gNOJelJRqY-D_iThses5VwE/edit?gid=0#gid=0
+
+expositor17b-13 = https://docs.google.com/spreadsheets/d/1bd7Nlo86o5GSIHNvC-yzLapJLWrPeXxEQeKz_7MssrE/edit?gid=0#gid=0
+
+expositor17b-14 = https://docs.google.com/spreadsheets/d/1GGRY1LXrmuaNQGmZlzvcTpYVroeKfe0gPPNIrM2asOc/edit?gid=0#gid=0
+
+expositor17b-15 = https://docs.google.com/spreadsheets/d/1cqsK_zK-9F6tjTOhC2FdBJSR4AVD0nbOIzaXFCUU_Us/edit?gid=0#gid=0
+
+expositor17b-16 = https://docs.google.com/spreadsheets/d/1OWVRbhuW-5caEFGERKp_C7iXch5T0Kg56FnhtSpqdIE/edit?gid=0#gid=0
+
+expositor17b-17 = https://docs.google.com/spreadsheets/d/1upWGh2CxPt1NybKxmJ6Vf6CzBrlga5YphQVJrn09JcU/edit?gid=0#gid=0
+
+expositor17b-18 = https://docs.google.com/spreadsheets/d/1JycOLXAOM78PVkhUJKi7vBnOohpf5IzdQQ50L-HS1-g/edit?gid=0#gid=0
+
+expositor17b-19 = https://docs.google.com/spreadsheets/d/1PG1ByNYwjtkQLRhOtKC-OeJ4T0VgUPTA1QmHG0W2c0k/edit?gid=0#gid=0
+
+expositor17b-20 = https://docs.google.com/spreadsheets/d/1B1-0SXG7G0TiaXgmNOzNZmdeUeyDgyNKzHo8zcPxf5s/edit?gid=0#gid=0
+
+expositor17b-21 = https://docs.google.com/spreadsheets/d/1ufxpQe2AnF-21f_uiJOVDDCqV2XoqValMO4XdvNfqt0/edit?gid=0#gid=0
+
+expositor17b-22 = https://docs.google.com/spreadsheets/d/1Fb6RlCJCsHnFv-ic3Fap7uImWiNN6np79VG_v-JC0W4/edit?gid=0#gid=0
+
+expositor17b-23 = https://docs.google.com/spreadsheets/d/1Yur0JeyhAsjpvBPbGCLSqVkTpKOmw4b_fN2X3QpQ1Wk/edit?gid=0#gid=0
+
+expositor17b-24 = https://docs.google.com/spreadsheets/d/1imjON31dYaQDVCVXGkyFKTgMTPdqIuVEVWLo9U9X_hM/edit?gid=0#gid=0
+
+expositor17b-25 = https://docs.google.com/spreadsheets/d/1vboE1LpBMcoOBA4K61Gx7mpVZ6vWQjoWZEh5t062wzQ/edit?gid=0#gid=0
+
+expositor17b-26 = https://docs.google.com/spreadsheets/d/1ZiL3My3-tyBMw8JA5z13k6ZuyvsyBh34n0diiaRRkN0/edit?gid=0#gid=0
+
+expositor17b-27 = https://docs.google.com/spreadsheets/d/1yPGXwjVT006ChgPT2ybPL-s3me5dhKKsRw0vTNNN9VA/edit?gid=0#gid=0
+
+expositor17b-28 = https://docs.google.com/spreadsheets/d/1IHv5tjm5XLgzOUj16778-5kOp-_EI7NtEU5o55aCQYc/edit?gid=0#gid=0
+
+expositor17b-29 = https://docs.google.com/spreadsheets/d/1j0lVJZcTsKTZBdfLX3VEdvkB5qBJ7hgmAvt7JdYMY84/edit?gid=0#gid=0
+
+expositor17b-30 = https://docs.google.com/spreadsheets/d/11c8ni1HoCCe5LN0vzeiFs28bekojBioPv2Iz0tpXBAU/edit?gid=0#gid=0
+
+expositor17b-31 = https://docs.google.com/spreadsheets/d/1sGdQ-cK9hfw0oIPjLIQycFD_YtGPq5wT6RYJyvN8HHE/edit?gid=0#gid=0
+
+expositor17b-32 = https://docs.google.com/spreadsheets/d/1ZVcGKYTg_1h9I8D7sdxXJE3yJ58Lolmg2pk7BpnI06U/edit?gid=0#gid=0
+
+expositor17b-33 = https://docs.google.com/spreadsheets/d/1tE09MmQ9YRu5WRLEG9LTBlzKeEqBYISgXUubjudq2i4/edit?gid=0#gid=0
+
+-- Expositor 18B -- 
+
+expositor18b-1 = https://docs.google.com/spreadsheets/d/1PMG4omtkgGmyw5QNEJwZN78EIJJ1fPiR1br6XD_WkhA/edit?gid=0#gid=0
+
+expositor18b-2 = https://docs.google.com/spreadsheets/d/1VeB74Xgk0VVNJC0YIxJeyftCk5kGu2yN0HPC9BgiowU/edit?gid=0#gid=0
+
+expositor18b-3 = https://docs.google.com/spreadsheets/d/1sTpFOefHEenqPM8BoNFBHBjRUWD0iofcGUTQ1Xt9PKM/edit?gid=0#gid=0
+
+expositor18b-4 = https://docs.google.com/spreadsheets/d/1Zkl28UBF4LbrropOeJ_WHHTKHRo7loa3l4hB54E8p1g/edit?gid=0#gid=0
+
+expositor18b-5 = https://docs.google.com/spreadsheets/d/1soIDuduTFYiyEEGO3-LzAmtsZBL210IywlORpmYb2t0/edit?gid=0#gid=0
+
+expositor18b-6 = https://docs.google.com/spreadsheets/d/1vRRfGW0-wUrMIluVX8DGxj6dFqzbmxYcY_ydnRk_Cr4/edit?gid=0#gid=0
+
+expositor18b-7 = https://docs.google.com/spreadsheets/d/1XCtA-U3BRMaAcIVhQdfWzEeGIbTB7xa6ZPNoBHv-M7o/edit?gid=0#gid=0
+
+expositor18b-8 = https://docs.google.com/spreadsheets/d/1o6q7LPcKOf0cQWYzAnuwQEB2pY57EeMOGCmm1L-RK4Y/edit?gid=0#gid=0
+
+expositor18b-9 = https://docs.google.com/spreadsheets/d/1nnAlmaA7HzCqNQfUq_lgwp08Fun9BqorgG_Pkkqup2g/edit?gid=0#gid=0
+
+expositor18b-10 = https://docs.google.com/spreadsheets/d/1v1OVtNZB7MlNaNd_YYKcntJu_2hDSoYlGjPmVDZ-p7w/edit?gid=0#gid=0
+
+expositor18b-11 = https://docs.google.com/spreadsheets/d/1lkoPrKLPlKsW_tpEr_U0RHxJI9u7smzubkH75fXj_hM/edit?gid=0#gid=0
+
+expositor18b-12 = https://docs.google.com/spreadsheets/d/1ErikA9VxNsKqmJn0goiDuCSL-cFyuD27vBMGS1ZMixg/edit?gid=0#gid=0
+
+expositor18b-13 = https://docs.google.com/spreadsheets/d/1hwqpiZ_8t-9EKxnOWB91FTETndHCfW1btAd-98TRILQ/edit?gid=0#gid=0 
+
+expositor18b-14 = https://docs.google.com/spreadsheets/d/1CZzqXwyvfShI3uIFTbLxmjyhLIXOvcxnwbjfZvi5ocY/edit?gid=0#gid=0
+
+expositor18b-15 = https://docs.google.com/spreadsheets/d/1pxTYuDEVq-661BO-D49eFBBzBwZbA0EEAeyJQquysOo/edit?gid=0#gid=0
+
+expositor18b-16 = https://docs.google.com/spreadsheets/d/1OQTuoIfBeRRzHbKU48S3UjweJfXARwKL_tliw74hSFc/edit?gid=0#gid=0
+
+expositor18b-17 = https://docs.google.com/spreadsheets/d/1rXeeu6IXi4IAUfMugSpxLy30n6kh8spasddupDqwi80/edit?gid=0#gid=0
+
+expositor18b-18 = https://docs.google.com/spreadsheets/d/1rODJdi-uEYkaW3YiV6CYnYAYRADq1izdOZ1F9Iq2bCs/edit?gid=0#gid=0
+
+expositor18b-19 = https://docs.google.com/spreadsheets/d/1gYKWEug3eROl0xKl4b0l6PYaUuJ-IPSWL1wxZirKr1c/edit?gid=0#gid=0
+
+expositor18b-20 = https://docs.google.com/spreadsheets/d/1rpC7vaSE-fMo0xoeramBSrNHrnpC8h2lm0TfNXnqvQk/edit?gid=0#gid=0
+
+expositor18b-21 = https://docs.google.com/spreadsheets/d/1dg7F_z44TMXFSZ8aD3nhNiPTFVzcm9NwoiE-seJjWj4/edit?gid=0#gid=0
+
+expositor18b-22 = https://docs.google.com/spreadsheets/d/1hudnDR3AtmMXbnfxJr1J-Dj96fwfPhn_g9XaH9kMeAg/edit?gid=0#gid=0
+
+expositor18b-23 = https://docs.google.com/spreadsheets/d/10ohyOluBbMDLM4A2QeNhkiycFl38lbhSNvaTOm8n9cI/edit?gid=0#gid=0
+
+expositor18b-24 = https://docs.google.com/spreadsheets/d/191zWJE9QX-GU4CUjycGoV13t07oTulZgJw8Y299wazo/edit?gid=0#gid=0 
+
+expositor18b-25 = https://docs.google.com/spreadsheets/d/1U8jrspLJ5cEBmmvY2-Zd-ZbutnU5hY3hLUN5xaQjPw0/edit?gid=0#gid=0
+
+expositor18b-26 = https://docs.google.com/spreadsheets/d/15Lt8CJ6wOL5VQt70GozEhDX4VdgmTBBXmMIDnhEgFZk/edit?gid=0#gid=0
+
+expositor18b-27 = https://docs.google.com/spreadsheets/d/1CuTT29M80tmPbAumsNuE06mN87jN6hg98aYxztJhdMc/edit?gid=0#gid=0
+
+expositor18b-28 = https://docs.google.com/spreadsheets/d/18c76M3vOUOhGFwBYASOC9e3tFEUMBRpeCi_YzuaT1No/edit?gid=0#gid=0
+
+expositor18b-29 = https://docs.google.com/spreadsheets/d/1tQfJxExbe9K7zZfb2DfN0XfD2OUV2PkryOSxlVHLeDA/edit?gid=0#gid=0
+
+expositor18b-30 = https://docs.google.com/spreadsheets/d/1hwo5KOtZTt0pUZxUJIuxVE-i_G3_MKva13PUtbNJp5w/edit?gid=0#gid=0
+
+expositor18b-31 = https://docs.google.com/spreadsheets/d/1KDrRxYea5l6WdV4Mf6S6E-LjtXzwJik6DfCLx-aXrDY/edit?gid=0#gid=0
+
+expositor18b-32 = https://docs.google.com/spreadsheets/d/1ZBfu5YJB3X2samunikfeXazj0uhPKdlZrlVetW3XvzQ/edit?gid=0#gid=0
+
+expositor18b-33 = https://docs.google.com/spreadsheets/d/19qBNU-Q8xcN2XWHlBwvhEgoBcaeIeZy9SUFSsOcXytw/edit?gid=0#gid=0
+
+-- Expositor 1A -- 
+
+expositor1a-1 = 
+
+-- Expositor 2A -- 
+
+expositor2a-1 = https://docs.google.com/spreadsheets/d/10js8uJj7etwdk8MJJYuHgQWQ-UyMsrd3Czv_KKXQbYk/edit?gid=0#gid=0
+
+expositor2a-2 = https://docs.google.com/spreadsheets/d/1K2uOFQeOw2yn2Y-lubSkABlkbTguAqUKKhHV-nngjJo/edit?gid=0#gid=0
+
+expositor2a-3 = https://docs.google.com/spreadsheets/d/1yIDfxnuOKPOlLgTxrui_gkxBy4_q5aIaGHytizPjOzg/edit?gid=0#gid=0
+
+expositor2a-4 = https://docs.google.com/spreadsheets/d/12H74BJv9Q55SHkLZw8Vme7sQsvxW0lWwVRsLcLPS2GA/edit?gid=0#gid=0
+
+expositor2a-5 = https://docs.google.com/spreadsheets/d/1S7t-56Y7RbChCDDKgYQrlC-EoqSmOcvVRLSK4zU66hE/edit?gid=0#gid=0
+
+expositor2a-6 = https://docs.google.com/spreadsheets/d/1mNCGDShpQ0h2rvCC9Dqg-YItGnhkPfP1lX_ffndZyY0/edit?gid=0#gid=0
+
+expositor2a-7 = https://docs.google.com/spreadsheets/d/1UGNfWZaiEpBiC6AExCMxFwZfrZuYP83b1FqqxbjDvu4/edit?gid=0#gid=0
+
+expositor2a-8 = https://docs.google.com/spreadsheets/d/1iikUzeJ22D37O9kT_0iWtfYs0RC9uLFW0yF5A0ivK_4/edit?gid=0#gid=0
+
+expositor2a-9 = https://docs.google.com/spreadsheets/d/1PqWeBtjYdK_pLPQg-rojxAmWFes9dV_LCp_hje3nKcY/edit?gid=0#gid=0
+
+expositor2a-10 = https://docs.google.com/spreadsheets/d/1IyG_bntKuGnrhVThQKwL3iz-ddKQLrZb3eEtYFYVdu8/edit?gid=0#gid=0
+
+expositor2a-11 = https://docs.google.com/spreadsheets/d/1HO1p3cAv9vd_sH6NtXWz0MnV5i67BLJeR10Av-ExQIQ/edit?gid=0#gid=0
+
+expositor2a-12 = https://docs.google.com/spreadsheets/d/1f7zEK-hcGoF4jeX9eTUhS9b8LaZ3Gpef0WHoMWJltcw/edit?gid=0#gid=0
+
+expositor2a-13 = https://docs.google.com/spreadsheets/d/1pt695MYXgepTRJd6CEdbNgT-BfJ0WmCXbRpJXeHArnw/edit?gid=0#gid=0
+
+expositor2a-14 = https://docs.google.com/spreadsheets/d/1_qFtlE_Qq1LToDODnyktwYPdMezlbRv_q0-8g0mcWLc/edit?gid=0#gid=0
+
+expositor2a-15 = https://docs.google.com/spreadsheets/d/1vJFI9Yug0drneVqwVp91AbVoJXjAB45CfGiJXPipsdA/edit?gid=0#gid=0
+
+expositor2a-16 = https://docs.google.com/spreadsheets/d/1Wp5xqByzqM3ol5TXKVfviO_3iApCND-JVMB9Hy4PlcI/edit?gid=0#gid=0
+
+expositor2a-17 = https://docs.google.com/spreadsheets/d/1_DraEvjJk1YAM3D5hBP7aECUPIMByL4Dt5PEf9YFEes/edit?gid=0#gid=0
+
+expositor2a-18 = https://docs.google.com/spreadsheets/d/1nF_P1jX65evcDn-P8eqc6c5zh_9t1oW2CIbDghNxAHs/edit?gid=0#gid=0
+
+expositor2a-19 = https://docs.google.com/spreadsheets/d/1IGU-MbtIhE1uIjKLOKV_zj5Zy9c8HYYLBPugEB2uLrw/edit?gid=0#gid=0
+
+expositor2a-20 = https://docs.google.com/spreadsheets/d/1gcDqQf_SHObjc6h8cIkEq3vH7bCFt1enue3qQbZADSw/edit?gid=0#gid=0
+
+expositor2a-21 = https://docs.google.com/spreadsheets/d/1rRqGDaiVuW-xixMtA2c7z3ks5L3DftwT6ttH1N3LPr8/edit?gid=0#gid=0
+
+expositor2a-22 = https://docs.google.com/spreadsheets/d/18j5baeoBp1vI_bxr4A2PHLpzC-1F08U5HW3UM5T8r7w/edit?gid=0#gid=0
+
+expositor2a-23 = https://docs.google.com/spreadsheets/d/11GZsGjeHJIjVarOaoIuIpL-LjKxc1ErM18hvbJbIEA4/edit?gid=0#gid=0
+
+expositor2a-24 = https://docs.google.com/spreadsheets/d/1QpPn4pvzTgtcWP6EqKiDHc_VbgjXw1OtFtRKSh4AGVE/edit?gid=0#gid=0
+
+expositor2a-25 = https://docs.google.com/spreadsheets/d/1DJ-zVYVggyamjd1IH_3ppZXmpLGsBjJ8HkxZzYIIhaw/edit?gid=0#gid=0
+
+expositor2a-26 = https://docs.google.com/spreadsheets/d/1gBi7Nl3X2W6gJ_flba8z8ruZ_NlIZDWKVGqV2qONJ64/edit?gid=0#gid=0
+
+expositor2a-27 = https://docs.google.com/spreadsheets/d/17OggbG1BkSu3N5OoOpK2d2zR9cfLpVwUfzuTpEqtFq4/edit?gid=0#gid=0
+
+expositor2a-28 = https://docs.google.com/spreadsheets/d/1hRg7m4i8NCIQTysPx1f3yjpTQa4zwfcmMyoU8zERP3A/edit?gid=0#gid=0
+
+expositor2a-29 = https://docs.google.com/spreadsheets/d/1MQ7RgAbwtXHOAq0-cGKrpJt39j3cs1YP9Fp1u-NtWzE/edit?gid=0#gid=0
+
+expositor2a-30 = https://docs.google.com/spreadsheets/d/19RVOOGk64IHuOGKsOFvA3JY8_pfEbTdvh99hYtp52bw/edit?gid=0#gid=0
+
+expositor2a-31 = https://docs.google.com/spreadsheets/d/1OON3u9PsDuqFi5r8D2wM7VLNfY3HIbPkP_WbIGeGgp4/edit?gid=0#gid=0
+
+expositor2a-32 = https://docs.google.com/spreadsheets/d/1FogzwhqMog73pWkE_InzplxnN1C1ww50zZ-GGrssLeE/edit?gid=0#gid=0
+
+expositor2a-33 = https://docs.google.com/spreadsheets/d/1udazER2aky1n9t4cOWfwEBF0YjCfKCT-EGneqZGH8GU/edit?gid=0#gid=0
+
+-- Expositor 3A -- 
+
+expositor3a-1 = https://docs.google.com/spreadsheets/d/1C3TRoBXGl_En-sIpWRPlRV_sSN2VJiBMRODj9Elv0mM/edit?gid=0#gid=0
+
+expositor3a-2 = https://docs.google.com/spreadsheets/d/1shTtLxjuAYYAHsJPwASk2PlbvTg8j_vG2OkZn4xi2WA/edit?gid=0#gid=0
+
+expositor3a-3 = https://docs.google.com/spreadsheets/d/10ZkAinH3A285SjRhPyXWN-1LIhYoBkAXMcO0I9e7hsk/edit?gid=0#gid=0
+
+expositor3a-4 = https://docs.google.com/spreadsheets/d/1vlSiA8QJIJ5n10XxmPYukNMJ2lRkxUGg3xhkVIMLiMM/edit?gid=0#gid=0
+
+expositor3a-5 = https://docs.google.com/spreadsheets/d/1I6zLZfiv1_mZzziD6KkkzB_zNO2_BY25pVw5ca3Njcg/edit?gid=0#gid=0
+
+expositor3a-6 = https://docs.google.com/spreadsheets/d/1ggMI9Vn-YfqW1eAmS_TXbF95uEBOJfkR81OSs9Ba25w/edit?gid=0#gid=0
+
+expositor3a-7 = https://docs.google.com/spreadsheets/d/1aWlYitq7ez8qChqzKvYCUI1GaLPpxNSlznqfqVoRqS8/edit?gid=0#gid=0
+
+expositor3a-8 = https://docs.google.com/spreadsheets/d/1XkQKOF9CaWE1L6h8e6IMzlCqufkD-Evpa44KVOyvEo0/edit?gid=0#gid=0
+
+expositor3a-9 = https://docs.google.com/spreadsheets/d/1BzyLD5YjcyyrMCtgiXZFjVT7Bwz58vv-VlTzY3DW46s/edit?gid=0#gid=0
+
+expositor3a-10 = https://docs.google.com/spreadsheets/d/13pvZ8e3Wz-9Mewxwr4jed1rBmlxWTqnz712h0h4D1M0/edit?gid=0#gid=0
+
+expositor3a-11 = https://docs.google.com/spreadsheets/d/1b0GvyItoNLUW3niIwznrz06z-PZPVMGxxs0X2CWFacE/edit?gid=0#gid=0
+
+expositor3a-12 = https://docs.google.com/spreadsheets/d/1CSjj18tHrVBTivd5gT_LM5ZTR-aTgqhb88lnLYK5Tto/edit?gid=0#gid=0
+
+expositor3a-13 = https://docs.google.com/spreadsheets/d/158rD9jPb6n-hdvV2p_HgxlWy_l6tfOTN5cl6aZSJRQs/edit?gid=0#gid=0
+
+expositor3a-14 = https://docs.google.com/spreadsheets/d/104uKqtTQVRBEdaCxo7wftd9h1sRg1kiEp1hffwWZPzs/edit?gid=0#gid=0
+
+expositor3a-15 = https://docs.google.com/spreadsheets/d/14E0FSp2UYeENMeggMZrlrw9atI16FuWvDwyUYo9_fzQ/edit?gid=0#gid=0
+
+expositor3a-16 = https://docs.google.com/spreadsheets/d/132YSv-FfIjqVI21ZeZZDjLXjiQARXoSrawupjSGDsXc/edit?gid=0#gid=0
+
+expositor3a-17 = https://docs.google.com/spreadsheets/d/1qN5OOKLJo5ycIh35LlE4xkdDFfRZeBX5qivQSqesqGk/edit?gid=0#gid=0
+
+expositor3a-18 = https://docs.google.com/spreadsheets/d/1TLEI9MoEgj7lsX5WsDYJZ0RDfiaZ2GDh4fN6WlsHDZY/edit?gid=0#gid=0
+
+expositor3a-19 = https://docs.google.com/spreadsheets/d/1T3vOXDVfvUFy6B5jE2wNeRjp-_6yAD5u_T3c4kBYgFI/edit?gid=0#gid=0
+
+expositor3a-20 = https://docs.google.com/spreadsheets/d/1SdCQ-XC9cDtlQmBSLrCO85kASGY8Z8S0HqpIAbaNazA/edit?gid=0#gid=0
+
+expositor3a-21 = https://docs.google.com/spreadsheets/d/11TjcIIEm9seOY_4cG1uXioeXjwqglOuLQAsZC2JUdW4/edit?gid=0#gid=0
+
+expositor3a-22 = https://docs.google.com/spreadsheets/d/1VDWQ8iVlyV7gfntIybBC5zNmQF75-Xow76UZBNg-93A/edit?gid=0#gid=0
+
+expositor3a-23 = https://docs.google.com/spreadsheets/d/1GB18p953B4AmjGBZNG5wV17IvGR-TBofxKaaGQy2RmA/edit?gid=0#gid=0
+
+expositor3a-24 = https://docs.google.com/spreadsheets/d/13XdRLoJqxj7Zsr671wGnC__O1HXBAVfv_nun2wXsn-Y/edit?gid=0#gid=0
+
+expositor3a-25 = https://docs.google.com/spreadsheets/d/1dV0EAzdoFBU8LQkRuA8attvYhz7mAxa8ZiqFPNApKyE/edit?gid=0#gid=0
+
+-- Expositor 4A -- 
+
+expositor4a-1 = https://docs.google.com/spreadsheets/d/1WLervPje08qi7KqIVc80ZUMfDyWMGpDjXu6B4EeVQ60/edit?gid=0#gid=0
+
+expositor4a-2 = https://docs.google.com/spreadsheets/d/17ucQkWHzVdJ_z_iD5T0QKNQZ2WiIMZse7uh2O4UaUYw/edit?gid=0#gid=0
+
+expositor4a-3 = https://docs.google.com/spreadsheets/d/1x1pa-HU3iDUS4_vEcDjb9i9ypKWykemxsysWR1-ZpFs/edit?gid=0#gid=0
+
+expositor4a-4 = https://docs.google.com/spreadsheets/d/1Zxp0k1m_9KqjG3Jp70JqwqfYjYUYfFi_Og4o0VaRJZQ/edit?gid=0#gid=0
+
+expositor4a-5 = https://docs.google.com/spreadsheets/d/1FWTRVpNUQu3wR2NWFtD5Cp2DbJ315Grv8FTdllvErqk/edit?gid=0#gid=0
+
+expositor4a-6 = https://docs.google.com/spreadsheets/d/1quFfm-Bjz8loR9NHAa7gCBsyMtNf4_b9YL5fErS3-vg/edit?gid=0#gid=0
+
+expositor4a-7 = https://docs.google.com/spreadsheets/d/11FznauUdVmEIAwEAMWHRdc2nWr6HDcyW1sESfTdd30g/edit?gid=0#gid=0
+
+expositor4a-8 = https://docs.google.com/spreadsheets/d/1u0VKoIoN1ao9_PFf3-GBOPceLuCe7K16wEUmyyjj6uY/edit?gid=0#gid=0
+
+expositor4a-9 = https://docs.google.com/spreadsheets/d/18hsNvqCkp85onkyeB8PcKr1WnOnI9PcVPXLabe6tlPQ/edit?gid=0#gid=0
+
+expositor4a-10 = https://docs.google.com/spreadsheets/d/1w-4cxX4rriJMEwO-fMyPG9eidtTu8BMd7gBTEkkCklM/edit?gid=0#gid=0
+
+expositor4a-11 = https://docs.google.com/spreadsheets/d/1GB-JNbcOjd3B7YRaaucnNLDIWQ1QMjEwU_0VKB9BuKU/edit?gid=0#gid=0
+
+expositor4a-12 = https://docs.google.com/spreadsheets/d/151quBdnhKgP6Ajb6ht5IZ6DZvJtp8AqJAezmGksVVYs/edit?gid=0#gid=0
+
+expositor4a-13 = https://docs.google.com/spreadsheets/d/1uoWxZkR0CFvM1Mv2doFCgYQmKnUsv1rLuD3JrEGVbE4/edit?gid=0#gid=0
+
+expositor4a-14 = https://docs.google.com/spreadsheets/d/1A3uhxZvw729UFcEuyj2U8GdjFs9gQ1xKxczt0zKsjHQ/edit?gid=0#gid=0   
+
+expositor4a-15 = https://docs.google.com/spreadsheets/d/1MAZR44YvFZiveEADxaxzORdtIozDbLro9IUYbMtVKcg/edit?gid=0#gid=0
+
+expositor4a-16 = https://docs.google.com/spreadsheets/d/1WkfJuOfa0uGNGZPSTzIkJUljUdtLp9cX1WAVpnnxWBk/edit?gid=0#gid=0
+
+expositor4a-17 = https://docs.google.com/spreadsheets/d/1CrwtC3EphZi3ZFOYfLp2GYU0pb9CT8AfmWE8V7iGOJ4/edit?gid=0#gid=0
+
+expositor4a-18 = https://docs.google.com/spreadsheets/d/12dg0WoU2mEZbkcUbB3LPosQBfRLCNfswuQHrKOEQLVI/edit?gid=0#gid=0
+
+expositor4a-19 = https://docs.google.com/spreadsheets/d/1uR5pQ4qkQSbK6ZAtk_kVz7BbtsAlI2g4wxp8TftFDoA/edit?gid=0#gid=0
+
+expositor4a-20 = https://docs.google.com/spreadsheets/d/1VTeRW1FSMBTUvadTGvkZ1YwwaD-Jb1pfkcTarTYyzos/edit?gid=0#gid=0
+
+expositor4a-21 = https://docs.google.com/spreadsheets/d/1nmh4ipp1i9lr0isDSB0IQCDF8DlEXuPpVjWuPayGYio/edit?gid=0#gid=0
+
+expositor4a-22 = https://docs.google.com/spreadsheets/d/1rVcdC7R-fSxeOXybZAxAjv3VQhR0vYMpUidEZNTZQpE/edit?gid=0#gid=0
+
+expositor4a-23 = https://docs.google.com/spreadsheets/d/1pFbk0GWX0LircO94jPRBehfJvcKTQnUZJJ-0ykhzFRU/edit?gid=0#gid=0
+
+expositor4a-24 = https://docs.google.com/spreadsheets/d/18JfFq8VOOje2tfQdZNLiyc6n5qQe5AKmJiPqcE8S3rQ/edit?gid=0#gid=0
+
+expositor4a-25 = https://docs.google.com/spreadsheets/d/1k6Jmt6mR6xECSUBnrO5vYoFcN4F3hu7aYdYvp1dJjGc/edit?gid=0#gid=0
+
+expositor4a-26 = https://docs.google.com/spreadsheets/d/1PeGT_EkL9ouspcvkcWWj5U3Vbx69EwkkSZEdmcht0Io/edit?gid=0#gid=0
+
+expositor4a-27 = https://docs.google.com/spreadsheets/d/12lCz8_klxl19jMsHUhlUBhVkha1QtpBQgLqHomgjR0Y/edit?gid=0#gid=0
+
+-- Expositor 5A -- 
+
+expositor5a-1 = https://docs.google.com/spreadsheets/d/16gw_eej1k-A4ltLwLEI7EdGeZ0mrrFgY2ycysOV2Jr0/edit?gid=0#gid=0
+
+expositor5a-2 = https://docs.google.com/spreadsheets/d/18oM62uk_Z76wHkp_u1iNkW_PNq63De97s07GTrAn544/edit?gid=0#gid=0
+
+expositor5a-3 = https://docs.google.com/spreadsheets/d/1EtxDn15bQrAzzI4qy093jtbVMXCbHwlyG7JOBJN9JIg/edit?gid=0#gid=0
+
+expositor5a-4 = https://docs.google.com/spreadsheets/d/1wAT_zOf4VjcOABGA1Zs9N5irLJ6elQf4dDrwBlEqBPA/edit?gid=0#gid=0
+
+expositor5a-5 = https://docs.google.com/spreadsheets/d/1neiOKIqEJ9e1j7qyiQnIu7Vgs6S6-5tENPdLH2Rbspw/edit?gid=0#gid=0
+
+expositor5a-6 = https://docs.google.com/spreadsheets/d/1jF09nOH_WksvI6aPls7hYvOi9vqFiEKTwCfD8cDh0UU/edit?gid=0#gid=0
+
+expositor5a-7 = https://docs.google.com/spreadsheets/d/1PYODaM6pZXKDSc-SPhLHjD8l0oNwV0Sa9wmKbRcvIu0/edit?gid=0#gid=0
+
+expositor5a-8 = https://docs.google.com/spreadsheets/d/1gy-_P-yTsqV_ovbKiZCxd6lBFWEZSa98HOfduMWz0gA/edit?gid=0#gid=0
+
+expositor5a-9 = https://docs.google.com/spreadsheets/d/1KdKy7lqglCWOw4qpzgNwiyDQTcIFzDRVpxTf8oHClK0/edit?gid=0#gid=0
+
+expositor5a-10 = https://docs.google.com/spreadsheets/d/1PpC-O6jeQU9NJ4sLMRJZVaOzA7H_Oqww7jBDejHR0DQ/edit?gid=0#gid=0
+
+expositor5a-11 = https://docs.google.com/spreadsheets/d/11Y1YE6mANPCH9aB-sTGb7kRyDqwoWNil75fEdJFY94A/edit?gid=0#gid=0
+
+expositor5a-12 = https://docs.google.com/spreadsheets/d/1riXY_iYB4mqBaV_z-S8_71ukpxsXnbb4h_KLbaX_Q9Y/edit?gid=0#gid=0
+
+expositor5a-13 = https://docs.google.com/spreadsheets/d/1NVCJ8WyHZn8HLMPxc9V2-d5nvkNwZ3Y-DvBSTscQSJc/edit?gid=0#gid=0
+
+expositor5a-14 = https://docs.google.com/spreadsheets/d/1Rc93emAPWdfBt9UDeNLiLKH0iuHjdsmB4Gc8OcXI5b8/edit?gid=0#gid=0
+
+expositor5a-15 = https://docs.google.com/spreadsheets/d/10C_tLbCaLo3cxygLE4Pd_2IiDFbLgGu_w388m9050JE/edit?gid=0#gid=0 
+
+expositor5a-16 = https://docs.google.com/spreadsheets/d/1EWRm3IutYykdngWDPiKFbVZzCiLFx9wVNxIq2CXm3wQ/edit?gid=0#gid=0
+
+expositor5a-17 = https://docs.google.com/spreadsheets/d/1uywpJneLOVf2vX-gBFK7o-MOo6kseK30Tjh5ZNMwy7M/edit?gid=0#gid=0
+
+expositor5a-18 = https://docs.google.com/spreadsheets/d/1USiGUl4jIV-TXDLWu1o6aDorCPGqPXjP3gz0x5AleeE/edit?gid=0#gid=0
+
+expositor5a-19 = https://docs.google.com/spreadsheets/d/199SJ33qaQWOz0biMgfHBjo430aLcK2vD8jodUFZaL8o/edit?gid=0#gid=0
+
+expositor5a-20 = https://docs.google.com/spreadsheets/d/1uejEX_2MdpNUNuvhzL6nkdnW2MfiQgQxUf0TaIFAybc/edit?gid=0#gid=0
+
+expositor5a-21 = https://docs.google.com/spreadsheets/d/16Z7hTNCgMSHutgMofLQ1DjWrYv4AkJ5fUA5-oyzFpGc/edit?gid=0#gid=0
+
+expositor5a-22 = https://docs.google.com/spreadsheets/d/1xhZ1AinuckPjLy4H9QJQOWByKON0PZtID1xQIoyDfWU/edit?gid=0#gid=0
+
+expositor5a-23 = https://docs.google.com/spreadsheets/d/1lcWdiEKfHnrHDwsIrBnNvOIGJwsqWpr2ngmSphpzzcs/edit?gid=0#gid=0
+
+expositor5a-24 = https://docs.google.com/spreadsheets/d/1uyl_4gKSH80w_7bK-gEI259mVh8iY-PcanDELFPcZBY/edit?gid=0#gid=0
+
+expositor5a-25 = https://docs.google.com/spreadsheets/d/1kMyDq_HaKGZxD77mdIaEabR1WzNPSrfUL2gdT8CFrqs/edit?gid=0#gid=0
+ 
+expositor5a-26 = https://docs.google.com/spreadsheets/d/1ljZO1HGG_YNC81HYu2eNRkQHG17H1s6j9lLwBABEQhw/edit?gid=0#gid=0
+
+expositor5a-27 = https://docs.google.com/spreadsheets/d/1c19-RR6lv1a3aGSZvJu47mixzWr2mRmmagq3fee8RrM/edit?gid=0#gid=0
+
+-- Expositor 6A -- 
+
+expositor6A-1 = https://docs.google.com/spreadsheets/d/1iZlBImQQuoQ3Y-0Y4oT9-Rldj0WInOCSJbki12MkDhk/edit?gid=0#gid=0
+
+expositor6A-2 = https://docs.google.com/spreadsheets/d/1E6s6CaZ3xJTOjSgUlqzzchGaF0PqU8SXpnlUhdKJAwA/edit?gid=0#gid=0
+
+expositor6A-3 = https://docs.google.com/spreadsheets/d/1B0UQOtgHEzXN4Tyctnv-ds2G1w7fVV7LWPmbGA-21_s/edit?gid=0#gid=0
+
+expositor6A-4 = https://docs.google.com/spreadsheets/d/1vCd06luTBK8LAKTNp39VpFydF-w3NeGVBI4loq_eIsg/edit?gid=0#gid=0
+
+expositor6A-5 = https://docs.google.com/spreadsheets/d/1WhyEV37Z7RaroUU8u4b0rLKMzPANEZMnxNhNwfKrYvs/edit?gid=0#gid=0
+
+expositor6A-6 = https://docs.google.com/spreadsheets/d/19XFxjyflAwcM1ove9sDUE6jy3AAFbGNsnQsF5B3GD7M/edit?gid=0#gid=0
+
+expositor6A-7 = https://docs.google.com/spreadsheets/d/1ms71JYRkvBRUwTys23MggkHBkFmLrFFeh0m8OrBz3DE/edit?gid=0#gid=0
+
+expositor6A-8 = https://docs.google.com/spreadsheets/d/1j6V0MiyYAls_wrJqd0mNQvIGiK1M5bbUa3Ur2-bwSRI/edit?gid=0#gid=0
+
+expositor6A-9 = https://docs.google.com/spreadsheets/d/16Wy1ITbf_xBb8sPlOMYBYAY0Atvf6IJWaMHdQvc2g9g/edit?gid=0#gid=0
+
+expositor6A-10 = https://docs.google.com/spreadsheets/d/1NubnUdmERNRI1kzMq82qYAqPa_V9RQsx8DblD3VXmeI/edit?gid=0#gid=0
+
+expositor6A-11 = https://docs.google.com/spreadsheets/d/1OTyHYB-wexDth2IZTRyVl_6ZoAY2VgawktRq-I8J1rw/edit?gid=0#gid=0
+
+expositor6A-12 = https://docs.google.com/spreadsheets/d/1M4FEVD9G4DhtTkGr12w_fiO0c2VuHVd08tIhO93_Oaw/edit?gid=0#gid=0
+
+expositor6A-13 = https://docs.google.com/spreadsheets/d/1u_3cikZTf1OJNPhC-RL5BzvkKJHp_LY2Thyvmky2qbs/edit?gid=0#gid=0
+
+expositor6A-14 = https://docs.google.com/spreadsheets/d/1rgMJdFskmNjgOqriHe-ma-5YOxlYegzbE6BIRMoHvw8/edit?gid=0#gid=0
+
+expositor6A-15 = https://docs.google.com/spreadsheets/d/1ckFbJloc16ID7WQriRnLbT5aAV4I5F5nvvH8-NsZDlE/edit?gid=0#gid=0
+
+expositor6A-16 = https://docs.google.com/spreadsheets/d/1EDL1BlCrGyihTROPjD04Vh7p5ccFswl6Rjlg159ngTA/edit?gid=0#gid=0
+
+expositor6A-17 = https://docs.google.com/spreadsheets/d/17j0jhLcfMq1rITVB3ePmI5dWVvXQ-r9w9VIkp0EFYC8/edit?gid=0#gid=0
+
+expositor6A-18 = https://docs.google.com/spreadsheets/d/1uaA9Z4Rc4Y0JHCjiAXCmxVXk-Wtak2J39Vc7R8aP_rE/edit?gid=0#gid=0
+
+expositor6A-19 = https://docs.google.com/spreadsheets/d/1op_LqjfZMe43ns8cWqa9Fe-A34ry9sIY96GKB1nWEY0/edit?gid=0#gid=0
+
+expositor6A-20 = https://docs.google.com/spreadsheets/d/1lN_e8MoaNxthGb6_1VgchjpyL-nSXMzoqCnI8GZhLKM/edit?gid=0#gid=0
+
+expositor6A-21 = https://docs.google.com/spreadsheets/d/1x1Mlrk-o0JnD63RG_QDd9hoYPWdQFBPhupPqdUMKCAk/edit?gid=0#gid=0
+
+expositor6A-22 = https://docs.google.com/spreadsheets/d/1NpWe5-BG3RuheAnDzcsPW8anw7cg4_RXK_D3TF7M_9E/edit?gid=0#gid=0
+
+expositor6A-23 = https://docs.google.com/spreadsheets/d/1cLXW6sc0GOPxhyouLQVjCeh0QK57FoWax-NZIgC873o/edit?gid=0#gid=0
+
+expositor6A-24 = https://docs.google.com/spreadsheets/d/1xZDZ5l9pksSR2QYiLokhydt3NwCaLDtpBgbRnm8Z15c/edit?gid=0#gid=0
+
+expositor6A-25 = https://docs.google.com/spreadsheets/d/1G46_DeLOz_qmCURHy1PvZIkLwUzZnZOmY469slHEB4g/edit?gid=0#gid=0
+
+expositor6A-26 = https://docs.google.com/spreadsheets/d/1TvJDXVXZnZaykjs14pr7ZRRFzkN4v5mDc81znN39Krc/edit?gid=0#gid=0
+
+expositor6A-27 = https://docs.google.com/spreadsheets/d/1EYeoGLEkCe3s0Ene60jXUToXEH9tNodPEiJaxnIkzEY/edit?gid=0#gid=0
+
+expositor6A-28 = https://docs.google.com/spreadsheets/d/1OE36g-xyAqcSWQbQRJex5XwJ0oRRyVwG-fw81xw2kkQ/edit?gid=0#gid=0
+
+expositor6A-29 = https://docs.google.com/spreadsheets/d/1ioYvw0kmtNVvcwIU47N2U-Cc902NjS5xYH0iQaGJ54Q/edit?gid=0#gid=0
+
+expositor6A-30 = https://docs.google.com/spreadsheets/d/1uqIO5c7rqgs14Eh4XiedLKD6a8gX1B3_qhjeD9_p9a4/edit?gid=0#gid=0
+
+expositor6A-31 = https://docs.google.com/spreadsheets/d/1lCDBP5ogBpFTWpR3dVQzNnAzzhTKGdM-n8nwDPDmG6I/edit?gid=0#gid=0
+
+expositor6A-32 = https://docs.google.com/spreadsheets/d/1Oo71F7CSWF-Da-ByuCjnlyNhSNj00C-ptAZG9fOPpy4/edit?gid=0#gid=0
+
+expositor6A-33 = https://docs.google.com/spreadsheets/d/1GSuugJko1c4uu8upvWiO4KHHL9KV7hUF2uEHDBxiEEk/edit?gid=0#gid=0
+
+-- Expositor 7A -- 
+
+expositor7a-1 = https://docs.google.com/spreadsheets/d/1wsFc_vRw0EHhSCd1GFlGxtN0dUsr6pH7mTK0iTPyDog/edit?gid=0#gid=0
+
+expositor7a-2 = https://docs.google.com/spreadsheets/d/1ML0SXs8Vz7Q4mpFG__6TEhjFlb7LawMxzRCDQTSAFbg/edit?gid=0#gid=0
+
+expositor7a-3 = https://docs.google.com/spreadsheets/d/1Md2tXTWjRFVKR9qKHQDzzgmIPEIIONoTHYNxiK8Yf-8/edit?gid=0#gid=0
+
+expositor7a-4 = https://docs.google.com/spreadsheets/d/137qW_bt9FNwFBTgNYE1_gqA3QuKeogPdSlFhjgDVTS4/edit?gid=0#gid=0
+
+expositor7a-5 = https://docs.google.com/spreadsheets/d/1q8HUeBtOgk03DgbuPSKcl91sdFOlnmtJRT2pfXTpUWY/edit?gid=0#gid=0
+
+expositor7a-6 = https://docs.google.com/spreadsheets/d/1WE8_mQYzhSWHk383v-F9RHyE-zvYZcJCLwCfeYNnERo/edit?gid=0#gid=0
+
+expositor7a-7 = https://docs.google.com/spreadsheets/d/1aC-9EG8uRTtq6r3bnitxQ6c_doB0yUB5HZ1U6Q6xPh0/edit?gid=0#gid=0
+
+expositor7a-8 = https://docs.google.com/spreadsheets/d/1Y17ezq7HOsUHEZednhfq0IEDRB3HYOPmDQiSaDcHrVE/edit?gid=0#gid=0
+
+expositor7a-9 = https://docs.google.com/spreadsheets/d/1BhBN8P1SsE-AvmT-WmoEEGaAxRNsaTQUB3FrCZ_OzQo/edit?gid=0#gid=0 
+
+expositor7a-10 = https://docs.google.com/spreadsheets/d/1Dh8F-RxLR0fT93zaLNhrrJ9tHSEYCHAxN1ZGGu6OFKo/edit?gid=0#gid=0
+
+expositor7a-11 = https://docs.google.com/spreadsheets/d/1JrXjbRGablLhSv4gQClQHiEydl5blOW7ZIK-d-Ih6RY/edit?gid=0#gid=0
+
+expositor7a-12 = https://docs.google.com/spreadsheets/d/18w2yKm7Lwy0N8VLJgXlOfiHudMhzCMj7BJpqz64JCz0/edit?gid=0#gid=0
+
+expositor7a-13 = https://docs.google.com/spreadsheets/d/1KqWTsjjMgnNAs10f_Gph9AzwY_H-ViXT4XahsPbe13E/edit?gid=0#gid=0
+
+expositor7a-14 = https://docs.google.com/spreadsheets/d/1khnZ-ryFDAuByUjeczerr0o_flA1btDCwG-CthktQIo/edit?gid=0#gid=0
+
+expositor7a-15 = https://docs.google.com/spreadsheets/d/1m5zEal9ycHqInwmeuvrf7qaCx2x4pIPFDULTbKfpIq8/edit?gid=0#gid=0
+
+expositor7a-16 = https://docs.google.com/spreadsheets/d/1i47hQ94EB4NcryAHbk21rx3HjBeqxIVyhjFKjazW5Ag/edit?gid=0#gid=0
+
+expositor7a-17 = https://docs.google.com/spreadsheets/d/1kYuuPoVTC53DyrlsQkxLzIw_dZR4LNPnk__WQ-KBdeQ/edit?gid=0#gid=0
+
+-- Expositor 8A -- 
+
+expositor8a-1 = https://docs.google.com/spreadsheets/d/1CCJVX5qxbhQvw2FmL0UGvFP4L3K_h-nQdPhfT1HI43I/edit?gid=0#gid=0
+
+expositor8a-2 = https://docs.google.com/spreadsheets/d/1wK-3XknWad41Xpt_9zx7AYxOAb69nCIGpVK3Vs8QFeI/edit?gid=0#gid=0
+
+expositor8a-3 = https://docs.google.com/spreadsheets/d/1hOu-bNNNdvaI2tLCSqeneyPvUQvvWRIw0TwG7uiHohI/edit?gid=0#gid=0
+
+expositor8a-4 = https://docs.google.com/spreadsheets/d/1j6e-qSoGeanBtyiTIPo--qdGZDnSW5lq7FT984wEAJs/edit?gid=0#gid=0
+
+expositor8a-5 = https://docs.google.com/spreadsheets/d/1rp7urQlmCGf6N7W2EPeStQePGmSexrk1ibKhWdLVEs0/edit?gid=0#gid=0
+
+expositor8a-6 = https://docs.google.com/spreadsheets/d/1-vO4UkJdb8bnwN3JDMVpc3YnQvRMfpbLabgbVYyAMvE/edit?gid=0#gid=0
+
+expositor8a-7 = https://docs.google.com/spreadsheets/d/1vd39sCUnDYjnzM1Ls52Gj-HR11niQzDLI-8QzHvfH8I/edit?gid=0#gid=0
+
+expositor8a-8 = https://docs.google.com/spreadsheets/d/1rCx9v-6MFl-41AiN7IttoFkWURpP9lZQg2t8h7hZYsU/edit?gid=0#gid=0
+
+expositor8a-9 = https://docs.google.com/spreadsheets/d/14oUN7ge8i4JMLXy-Vjt6u1SYXmWXV-Zk2DyW7Ras0xw/edit?gid=0#gid=0
+
+expositor8a-10 = https://docs.google.com/spreadsheets/d/1pHPA8c6h2HYKEoRkGWpPHAaR7rR_yc1ikCpp6NtYa-0/edit?gid=0#gid=0
+
+expositor8a-11 = https://docs.google.com/spreadsheets/d/1JdfU23OLwQM_PfJS0F-q1jjiY7NCMJw2H_9ReQ5ATP8/edit?gid=0#gid=0
+
+expositor8a-12 = https://docs.google.com/spreadsheets/d/1BdNBs13IFL6n5_EOMa-ntKt1o0Viy-WmTbvpPFcVOAo/edit?gid=0#gid=0
+
+expositor8a-13 = https://docs.google.com/spreadsheets/d/1e03nQi86n1gxVeZ6gF2z7X0-FB73lV_7KqVwWEjoXaA/edit?gid=0#gid=0
+
+expositor8a-14 = https://docs.google.com/spreadsheets/d/1K40kBJPx1rORqJ46Cs6c9QvRgb9IhX0Zh81FB44Ssq0/edit?gid=0#gid=0
+
+expositor8a-15 = https://docs.google.com/spreadsheets/d/1gn0zqSle6hKnKEBa5g1WVO8NW1K0VjNk-JoW7MTwN0Y/edit?gid=0#gid=0
+
+expositor8a-16 = https://docs.google.com/spreadsheets/d/1N3Je8W0shxuuyWP2YRX3Dl1quHsuEavY9cjo5KYEbqI/edit?gid=0#gid=0
+
+expositor8a-17 = https://docs.google.com/spreadsheets/d/11MFyje4YkmXhWs1j7AOvwozX6lAO7LR8WIl7iaft9Os/edit?gid=0#gid=0
+
+expositor8a-18 = https://docs.google.com/spreadsheets/d/16ZVCYjN6ErohgTpRRplk1zj96nxRLPJiTl1jM8I5yXc/edit?gid=0#gid=0
+
+expositor8a-19 = https://docs.google.com/spreadsheets/d/11OUYaE7X241untMqK9QqX3leiuzQ0zOtEXpcHL87uvg/edit?gid=0#gid=0
+
+expositor8a-20 = https://docs.google.com/spreadsheets/d/1tUW38gsz-Sh-ha9tzSRcNIkeItY3XmttfJ44BBxJ6bs/edit?gid=0#gid=0
+
+expositor8a-21 = https://docs.google.com/spreadsheets/d/1zphZ81amok8rZJI7fartSfG7nJAv6Fd2cVyxKbRMx1s/edit?gid=0#gid=0
+
+expositor8a-22 = https://docs.google.com/spreadsheets/d/12fD8xEQr-l4Ixkcg8urFcKJMotdcjOeLBBtmLFcZ2PU/edit?gid=0#gid=0
+
+expositor8a-23 = https://docs.google.com/spreadsheets/d/1OSI_-G3GN9OTlk5tJj66oDluHSLu5VCfDZOdaEmCaRo/edit?gid=0#gid=0
+
+expositor8a-24 = https://docs.google.com/spreadsheets/d/15Ku71uOtZjXiklJqZvw4WMep4MlFPRWB1pIQWpsX0jo/edit?gid=0#gid=0
+
+expositor8a-25 = https://docs.google.com/spreadsheets/d/1P1LS4PlHJ8d8WKwWibtI2UlfD6IrsT7cETyWjTVMi3k/edit?gid=0#gid=0
+
+expositor8a-26 = https://docs.google.com/spreadsheets/d/1_pGnY7_PfeB0YcClJpr2VKrl618ArcH7Z-ZySlq_uRs/edit?gid=0#gid=0
+
+expositor8a-27 = https://docs.google.com/spreadsheets/d/1gNWYL9nlC4EKEq5DrBCMwzedo4C9wXZGSki_EoGXY2g/edit?gid=0#gid=0
+
+expositor8a-28 = https://docs.google.com/spreadsheets/d/1AdlvrgP-ie5UMa-yO1MJJ2K2ovT1glUDrFD3zDLWjKQ/edit?gid=0#gid=0
+
+expositor8a-29 = https://docs.google.com/spreadsheets/d/1nh4QuvMAs-svvzNvqobVxkFagPJ5fjvgA-xdLp1Cc9Q/edit?gid=0#gid=0
+
+expositor8a-30 = https://docs.google.com/spreadsheets/d/1lw3a8r5nXisV-PDDHEy1Tpib_ujuwD7WXhAZ5MeG7zI/edit?gid=0#gid=0
+
+expositor8a-31 = https://docs.google.com/spreadsheets/d/1wJSBD451HiogMZNlYI1jM_0l9verCmvbO6rF0I6pQU8/edit?gid=0#gid=0
+
+expositor8a-32 = https://docs.google.com/spreadsheets/d/1a595Jp82nNrQQ6biRteuXOvE2cfPd1SvbX7WOkoFHYw/edit?gid=0#gid=0
+
+expositor8a-33 = https://docs.google.com/spreadsheets/d/14hQZjYG8PYWGSzTS4gAczh1hmC1bCZPqX2gTA5CPIWY/edit?gid=0#gid=0
+
+-- Expositor 9A -- 
+
+expositor9a-1 = https://docs.google.com/spreadsheets/d/1AiK22zpuVdFAy4UykRs4fYNm7DAudOYhgQ6k27TlVkg/edit?gid=0#gid=0
+
+expositor9a-2 = https://docs.google.com/spreadsheets/d/1tyrfGuZHHy6bHchMuaxZCZaGA6QF7Z7C8KPfmrXk_5M/edit?gid=0#gid=0
+
+expositor9a-3 = https://docs.google.com/spreadsheets/d/1FbMCW9-XUMcs2ynV0yyUySvENrsLUCtgSfGma-YlWao/edit?gid=0#gid=0
+
+expositor9a-4 = https://docs.google.com/spreadsheets/d/1EKuKj0-qOH3CpG0qEmICzuZj2-zuAo24wE340uR1RRI/edit?gid=0#gid=0
+
+expositor9a-5 = https://docs.google.com/spreadsheets/d/1pIzCfJfP93oGwTZ0C-Lq8abIZarjiNosIfGaE07ugbs/edit?gid=0#gid=0
+
+expositor9a-6 = https://docs.google.com/spreadsheets/d/1N8c9IJ7wO1XI4sVKBAUqHA5oRYIKTKpoHJOriafNtOU/edit?gid=0#gid=0
+
+expositor9a-7 = https://docs.google.com/spreadsheets/d/14lhqghlrzvhx1K4WmRyZoq8bkkwMf6cR2PbdLKTNv_U/edit?gid=0#gid=0
+
+expositor9a-8 = https://docs.google.com/spreadsheets/d/1DkE33nBKzjggWJf5GZZjpbOjC_B6aiqc63A-5Av0BJM/edit?gid=0#gid=0
+
+expositor9a-9 = https://docs.google.com/spreadsheets/d/17f5EzjBtWtB6XsVzhYJJaHQxDQTDdIyc-8f6Ih2cNtQ/edit?gid=0#gid=0
+
+expositor9a-10 = https://docs.google.com/spreadsheets/d/1_p5h6ZY0Yl1Wv1_KS76VY3Y1_lesRA_m_b7FDQWNBg0/edit?gid=0#gid=0
+
+expositor9a-11 = https://docs.google.com/spreadsheets/d/1DDuhAZ5VYgj4OCfgU3_ydkTfAOIGI-097eFhOvZ5qB4/edit?gid=0#gid=0
+
+expositor9a-12 = https://docs.google.com/spreadsheets/d/19EMROoo5qmU_NDi8khCLFi0bLGE_GKSKQYfeg7ypeYk/edit?gid=0#gid=0
+
+expositor9a-13 = https://docs.google.com/spreadsheets/d/1zI2PZ8wLYjcOWNF_IF5Ts9xNNOHPeEHqQjYbG8vKUmE/edit?gid=0#gid=0
+
+expositor9a-14 = https://docs.google.com/spreadsheets/d/1qZoNr5vIi_K0riXY0Pn8jQM2-Zkaa4z-ZAYE4EsJ2yw/edit?gid=0#gid=0
+
+expositor9a-15 = https://docs.google.com/spreadsheets/d/1Te5Fuh_dNP8ddCC8WbhJhAzXw6L9nEZr6lIGuge0GSY/edit?gid=0#gid=0
+
+expositor9a-16 = https://docs.google.com/spreadsheets/d/1iP6Lw50mFjC3PX6ngdcO_V620RQSn-oGQCtZ_uh1frM/edit?gid=0#gid=0
+
+expositor9a-17 = https://docs.google.com/spreadsheets/d/1TUgz7YZQSvHyzr1jM0tfeHhtIzA4DbLYJXEe9XDS9q0/edit?gid=0#gid=0
+
+expositor9a-18 = https://docs.google.com/spreadsheets/d/1tfN8jYHP5WC4QcRItHcyK-QlKELttfwXIQRCxM0s47g/edit?gid=0#gid=0
+
+expositor9a-19 = https://docs.google.com/spreadsheets/d/1jBI3zNj4A8-ovt1v0jCM4MJ3ybbA5-7vgqEx7mCP7qo/edit?gid=0#gid=0
+
+expositor9a-20 = https://docs.google.com/spreadsheets/d/1NiA1rptgxB2IN0QI4pFEIVFnD49ghhaFuy3R9Q0FO6c/edit?gid=0#gid=0
+
+expositor9a-21 = https://docs.google.com/spreadsheets/d/1XSUiVQXiNJetq1wV8eNNO02Bze5I90kLrxf-RKZY1AA/edit?gid=0#gid=0
+
+expositor9a-22 = https://docs.google.com/spreadsheets/d/1OG3qXqhZ1pN6ZXFqr-N4HToGAuVRkXeQE_6bBCA1DNk/edit?gid=0#gid=0
+
+expositor9a-23 = https://docs.google.com/spreadsheets/d/1GdaxccrOuF0Lz70rRGg3Hr7VBu_kzDDar1r1dWiQKaM/edit?gid=0#gid=0
+
+expositor9a-24 = https://docs.google.com/spreadsheets/d/1fEBDyEdXM5Jumk8Fxw2WRRpT9GPMblwk1TW3CfTu3vs/edit?gid=0#gid=0
+
+expositor9a-25 = https://docs.google.com/spreadsheets/d/1yIysvu9yNyG9N1vP7DOZVlDtlFahtkyok971BCI9hwM/edit?gid=0#gid=0
+
+expositor9a-26 = https://docs.google.com/spreadsheets/d/1TcaAVUYQkz0ceQKh4ICcJcoIqgAKW0qYCqPCp1mPyXE/edit?gid=0#gid=0
+
+expositor9a-27 = https://docs.google.com/spreadsheets/d/1zJ6nITmoTBM-YNWk0PVI6dA9MklbKn6m4YGrlhBAD2U/edit?gid=0#gid=0
+
+expositor9a-28 = https://docs.google.com/spreadsheets/d/1mAAIhgNMY3YAhyKdJfTB-PvkJEQJOv2CNmUyodnERNg/edit?gid=0#gid=0
+
+expositor9a-29 = https://docs.google.com/spreadsheets/d/1NzivuMUUJP6QLsRCQJPVBo4SAem6GUXop6ZM8bAJ5yY/edit?gid=0#gid=0
+
+expositor9a-30 = https://docs.google.com/spreadsheets/d/19VnNi0MSnxmGqm7Jc3alU4BnqrxJRxakYsvFp1t4HAQ/edit?gid=0#gid=0
+
+expositor9a-31 = https://docs.google.com/spreadsheets/d/1vC-o1VM7K5TnY78RgXhc0Qzt2McafYA60kmMAHMshKQ/edit?gid=0#gid=0
+
+expositor9a-32 = https://docs.google.com/spreadsheets/d/1GA0zxw5XkaYS5CwZXid8_gJK-Cah-GFtncb17fcgj20/edit?gid=0#gid=0
+
+expositor9a-33 = https://docs.google.com/spreadsheets/d/1vPQAQocrxJqzZIR1arTsNeqwYmQHxWsXHc3JyAHfA98/edit?gid=0#gid=0
+
+-- Expositor 10A -- 
+
+expositor10a-1 = https://docs.google.com/spreadsheets/d/1SNKB_GN4XK37DXp5pngWqKLbs0TKeB0QXPhs7clg2us/edit?gid=0#gid=0
+
+expositor10a-2 = https://docs.google.com/spreadsheets/d/1phiCs8pMwNBVOvWDqoqYEtzdppDoNqqA0hiOKh1O6oM/edit?gid=0#gid=0
+
+expositor10a-3 = https://docs.google.com/spreadsheets/d/1af53RJAur7ELSpE_PWaS_hK4dgBUbexOe-sLnGY3XQY/edit?gid=0#gid=0
+
+expositor10a-4 = https://docs.google.com/spreadsheets/d/18DUxvGLU6Maqd0DIgV2voVm3jKNe-RjvHADHCopTDT8/edit?gid=0#gid=0
+
+expositor10a-5 = https://docs.google.com/spreadsheets/d/1sARGikKRJgRyx6UDJt-5KsvxqRrSMlQ8Z10SZ5wi8Wg/edit?gid=0#gid=0
+
+expositor10a-6 = https://docs.google.com/spreadsheets/d/1XNIBMbzwd1iQ2k8Ov6CXOEvJ-A95a_GrvJMCv975ABs/edit?gid=0#gid=0
+
+expositor10a-7 = https://docs.google.com/spreadsheets/d/1SxVZ741nKdCnabygHlXUK8eJ7k0ewkTvL57s44F8jQk/edit?gid=0#gid=0
+
+expositor10a-8 = https://docs.google.com/spreadsheets/d/1x_yKzX2Gw8F1RGmFrbcNzs4RJIFTDZI_gkiVfPxqc-w/edit?gid=0#gid=0
+
+expositor10a-9 = https://docs.google.com/spreadsheets/d/1ELvN6I26AwVxWdOKFGfuBpyt-YCWbMwPlPKIyOgRdHY/edit?gid=0#gid=0
+
+expositor10a-10 = https://docs.google.com/spreadsheets/d/1nHnWnJGSktpEgFTH6o85WXpW2xw_2WXRriE_pQ1pMlQ/edit?gid=0#gid=0
+
+expositor10a-11 = https://docs.google.com/spreadsheets/d/1Z8ucbBgOUWNQh-z4k5nJl1MNjScVsowGbeD28uogIZI/edit?gid=0#gid=0
+
+expositor10a-12 = https://docs.google.com/spreadsheets/d/1v4l7kQKPMbF0iI9kD1ISLd3cPDMWCvatypJOvRYQLOI/edit?gid=0#gid=0
+
+expositor10a-13 = https://docs.google.com/spreadsheets/d/1TGnr4KALA9delGfT14gIq6feCcjhGW3_PRs5SI1qxD8/edit?gid=0#gid=0
+
+expositor10a-14 = https://docs.google.com/spreadsheets/d/1EWS6BO9Smfm1vwYqH8QQzyNlmPtXKmVpOQNAmMtWvmI/edit?gid=0#gid=0
+
+expositor10a-15 = https://docs.google.com/spreadsheets/d/1xbesu7TAdre0wg-hzONs1GNuKy1XTFkacDSeOZBJCV0/edit?gid=0#gid=0
+
+expositor10a-16 = https://docs.google.com/spreadsheets/d/1RE7FolQSmGlbMwyxiYOljKlNIOgSj411AYSKa-CBc0Q/edit?gid=0#gid=0
+
+expositor10a-17 = https://docs.google.com/spreadsheets/d/1ILa_vHuQfwQVit-tM8QbCDYz__YJoAz6UDpOEPypHDk/edit?gid=0#gid=0
+
+expositor10a-18 = https://docs.google.com/spreadsheets/d/1l3A2ndsh8RFugU8D5bzwdbYdHl4DEB4elk5LtTBQ7Hs/edit?gid=0#gid=0
+
+expositor10a-19 = https://docs.google.com/spreadsheets/d/1lqfPPuAgFBfEUBNFFQ_B4t7uTfLYCkZq8GqdAL5z9Mw/edit?gid=0#gid=0
+
+expositor10a-20 = https://docs.google.com/spreadsheets/d/1U5uOqXFxYcJfD5CmFYf-Mnpf76jiDcjdw7NPiSSyino/edit?gid=0#gid=0
+
+expositor10a-21 = https://docs.google.com/spreadsheets/d/1FoVhJe2ub9Svh--cbunaxJjuS-1RBfcGbBaXu2LMZ00/edit?gid=0#gid=0
+
+expositor10a-22 = https://docs.google.com/spreadsheets/d/1B8WYrw5RvftH60OUSL6QXHAal0sXsdKI_-yf_NqcP-4/edit?gid=0#gid=0
+
+expositor10a-23 = https://docs.google.com/spreadsheets/d/1PgWXpGPDZcg9fAOCv60eRjLQ6jcQJsWgA9GqYz-AdXA/edit?gid=0#gid=0
+
+expositor10a-24 = https://docs.google.com/spreadsheets/d/1zOvJhO4GhHyxDDiL6eRxFVgslCv2BwLnFu-jpXgCJrI/edit?gid=0#gid=0
+
+expositor10a-25 = https://docs.google.com/spreadsheets/d/1XojE4hOglpscteC3BjQt1c3VUA2dbzsy6y8Twh8l8PM/edit?gid=0#gid=0
+
+expositor10a-26 = https://docs.google.com/spreadsheets/d/14yAAZ9Ptk9GxI37UcSEvI1cTATA5s2r6PaOXYxS6SHA/edit?gid=0#gid=0
+
+expositor10a-27 = https://docs.google.com/spreadsheets/d/1k6wKaN_Q4_7ECNl-jHjdjMX9i2vU99F6_xTnOUR2Bmc/edit?gid=0#gid=0
+
+expositor10a-28 = https://docs.google.com/spreadsheets/d/1wfRnWDvCyESB6MAvc1wJOyeyjzHmkUX7gs86v5Y1hL0/edit?gid=0#gid=0
+
+expositor10a-29 = https://docs.google.com/spreadsheets/d/1UUef-JcTK7w95qlYWWnKi2YdBVSErbD-ozANBZ3ijz0/edit?gid=0#gid=0
+
+expositor10a-30 = https://docs.google.com/spreadsheets/d/1AGwvq8U6i6MdCQTJOMLTOwQd5zEoLTXwHCXvEM1l3jA/edit?gid=0#gid=0
+
+expositor10a-31 = https://docs.google.com/spreadsheets/d/13D9yjXWQDzOQ0VbLOvvKLJjeuxpIVqQqR6cmLudLU-8/edit?gid=0#gid=0
+
+expositor10a-32 = https://docs.google.com/spreadsheets/d/1B4kDcT3WCJrtVOBoegIoD3D3BH46iavwpTwagjx6WzA/edit?gid=0#gid=0
+
+expositor10a-33 = https://docs.google.com/spreadsheets/d/1-ZODm3WEF6RJTh--8J-JyYHdUCbp46sQDM1mpFF7B74/edit?gid=0#gid=0
+
